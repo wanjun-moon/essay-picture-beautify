@@ -1,0 +1,937 @@
+figure_id,journal,doi,figure,source_version,figure_url,review_batch,layout_observation_zh
+NMI_PMC12088599_F01,Nature Machine Intelligence,10.1038/s42256-025-01005-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12088599/figure/Fig1/,首批,上下两层沿蓝色虚线分隔。上层交代指令、语言模型与数据库，下层把反馈变量贴近机械臂与轨迹。读正文时可以沿反馈箭头回查变量，适合学习高层决策与低层执行的画法。
+SR_PMC7616312_F01,Science Robotics,10.1126/scirobotics.adk5183,Figure 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7616312/figure/F1/,首批,A、B 用相同手掌朝向并列展示两种尺寸，C 拉远到展览现场。前两幅回答装置如何佩戴，后一幅交代在何处测试。给可用性研究配图时，可将这两种信息分开呈现。
+NCS_PMC12457188_F01,Nature Computational Science,10.1038/s43588-025-00854-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12457188/figure/Fig1/,首批,a 给出注意力运算，b 转为硬件模块，c、d 放大对应电路，e–h 用曲线解释器件响应。颜色在模块和局部电路间复用，方便读者逐级定位。
+IF_PMC7763495_F02,Information Fusion,10.1016/j.inffus.2020.10.015,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7763495/figure/fig2/,首批,上排给出 CycleGAN 生成器，下排展开 DiCyc。两排复用卷积和残差模块的色标，新增的形变支路单独布线。比较改进模型时，这种画法能让读者定位变化发生在哪一层。
+TPAMI_PMC8966209_F01,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2020.3026257,Fig. 1.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC8966209/figure/F1/,首批,左侧把三帧中的检测画成小例子，中列按上下两行构建不同网络，右列展示各自求解得到的轨迹。跨面板保留节点编号，读者可以从同一个检测回查两种建模方式。
+NE_PMC12202489_F01,Nature Electronics,10.1038/s41928-025-01386-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12202489/figure/Fig1/,首批,上部从佩戴位置转到声波受触压影响的示意，再定位织物阵列；下部两张照片展示实物。示意图中的换能器标记在照片中再次出现，把工作原理和实体联系起来。
+NP_PMC12058527_F01,Nature Photonics,10.1038/s41566-025-01619-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12058527/figure/Fig1/,首批,a、b 从布里渊散射和频移过渡到光学装置；c、d 以相同绘图语法并列常规方案与本文方案。正文要比较采样时，读者可以直接找两图中的红点和频谱小窗。
+NBE_PMC12092260_F01,Nature Biomedical Engineering,10.1038/s41551-024-01247-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12092260/figure/Fig1/,首批,上排把扫描系统光路和实物照片并列，探头位置用局部放大补充。下排用三幅坐标图拆开不同测量量，避免把频率响应、空间分布和噪声指标挤在一套坐标里。
+NC_PMC13396208_F01,Nature Communications,10.1038/s41467-026-73934-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13396208/figure/Fig1/,首批,顶部用器件透视图标出重复通道，中部把谱线采样和标定矩阵并列，底部再列重建步骤。矩阵的行列标注把实体通道和波长映射衔接起来，适合学习测量与计算的接口画法。
+AS_PMC13752246_F01,Advanced Science,10.1002/advs.78621,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13752246/figure/advs78621-fig-0001/,首批,从上到下依次给出生物感觉类比、人工触觉系统、原型照片和模块连线。上部建立功能对应，下部再交代工程实现；读者能从触觉输入一路追到解码结果。
+IF_j_inffus_2025_103333_F02,Information Fusion,10.1016/j.inffus.2025.103333,Fig. 2,期刊排版版（机构典藏）,https://opus.lib.uts.edu.au/bitstream/10453/190898/2/1-s2.0-S1566253525004063-main.pdf#page=5,首批,按输入、分割、融合、分类的顺序排布，分支连线对应网络组件。
+IF_j_inffus_2025_103516_F01,Information Fusion,10.1016/j.inffus.2025.103516,Fig. 1,期刊排版版（机构典藏）,https://pure.bond.edu.au/ws/files/298023563/1-s2.0-S1566253525005883-main_1_.pdf#page=6,首批,在传感器阵列实物照片上直接标注各模态，位置和设备一一对应。
+IF_j_inffus_2025_103516_F02,Information Fusion,10.1016/j.inffus.2025.103516,Fig. 2,期刊排版版（机构典藏）,https://pure.bond.edu.au/ws/files/298023563/1-s2.0-S1566253525005883-main_1_.pdf#page=6,首批,单张实验室照片交代背景布、目标、传感器与三脚架的相对位置。
+IF_j_inffus_2025_103643_F01,Information Fusion,10.1016/j.inffus.2025.103643,Fig. 1,期刊排版版（机构典藏）,https://eprints.bournemouth.ac.uk/41399/1/1-s2.0-S1566253525007158-main.pdf#page=4,首批,按试验时间排列阶段，用分支和回线区分条件与重复步骤。
+IF_j_inffus_2026_104125_F04,Information Fusion,10.1016/j.inffus.2026.104125,Fig. 4,期刊排版版（机构典藏）,https://pure.ulster.ac.uk/ws/files/238004428/1-s2.0-S1566253526000047-main.pdf#page=7,首批,左列按阶段排列栅格示例，中部呈现模型与验证，右列连接输出。
+IF_j_inffus_2026_104490_F01,Information Fusion,10.1016/j.inffus.2026.104490,Fig. 1,期刊排版版（机构典藏）,https://digibuo.uniovi.es/dspace/bitstream/10651/86254/3/1-s2.0-S1566253526003696-main.pdf#page=3,首批,并排复用同一棵树，以叶节点和分支标记比较两种相似度定义。
+SR_scirobotics_adk9978_F01,Science Robotics,10.1126/scirobotics.adk9978,Fig. 1,作者接受稿（机构典藏）,https://eprints.whiterose.ac.uk/221651/1/Combined.pdf#page=5,首批,上排分解阀体，下面两排沿相同列比较两种操作模式及其响应。
+SR_scirobotics_aec3393_F02,Science Robotics,10.1126/scirobotics.aec3393,Fig. 2,作者接受稿（机构典藏）,https://www.zora.uzh.ch/server/api/core/bitstreams/0fe704b4-ae93-4855-a6e3-7b6fee1754e7/content#page=4,首批,正反面并列，部件名称沿两侧对齐，引线指向佩戴位置。
+SR_scirobotics_aec3393_F03,Science Robotics,10.1126/scirobotics.aec3393,Fig. 3,作者接受稿（机构典藏）,https://www.zora.uzh.ch/server/api/core/bitstreams/0fe704b4-ae93-4855-a6e3-7b6fee1754e7/content#page=4,首批,小幅输入画面沿箭头汇入导航模块；输出端对应反馈设备。
+AS_PMC13042663_F01,Advanced Science,10.1002/advs.202523319,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13042663/figure/advs73848-fig-0001/,本轮新增,晶体生长与结构居左，右侧谱线分列
+AS_PMC13042663_F02,Advanced Science,10.1002/advs.202523319,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13042663/figure/advs73848-fig-0002/,本轮新增,过程示意接样品照片、尺寸分布和时间谱
+AS_PMC13042663_F03,Advanced Science,10.1002/advs.202523319,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13042663/figure/advs73848-fig-0003/,本轮新增,实物光路旁按波长列扫描曲线
+AS_PMC13042663_F04,Advanced Science,10.1002/advs.202523319,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13042663/figure/advs73848-fig-0004/,本轮新增,态密度峰与两幅轨道空间图对应
+AS_PMC13042663_F05,Advanced Science,10.1002/advs.202523319,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13042663/figure/advs73848-fig-0005/,本轮新增,光谱、拟合和荧光视野按测量层级排列
+AS_PMC13335114_F01,Advanced Science,10.1002/advs.202524281,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335114/figure/advs76013-fig-0001/,本轮新增,结构优化横向排列，下面给光谱响应
+AS_PMC13335114_F02,Advanced Science,10.1002/advs.202524281,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335114/figure/advs76013-fig-0002/,本轮新增,性质柱图配堆积示意和衰减曲线
+AS_PMC13335114_F03,Advanced Science,10.1002/advs.202524281,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335114/figure/advs76013-fig-0003/,本轮新增,细胞类型与染料作行列，另列时间序列
+AS_PMC13335114_F04,Advanced Science,10.1002/advs.202524281,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335114/figure/advs76013-fig-0004/,本轮新增,框选局部与对应位置强度剖面并排
+AS_PMC13335114_F05,Advanced Science,10.1002/advs.202524281,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335114/figure/advs76013-fig-0005/,本轮新增,两组连续帧分别排序，保留帧号
+AS_PMC13335114_F06,Advanced Science,10.1002/advs.202524281,FIGURE 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335114/figure/advs76013-fig-0006/,本轮新增,处理为行、时间为列，右侧定量同组变化
+AS_PMC13335771_F01,Advanced Science,10.1002/advs.75644,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335771/figure/advs75644-fig-0001/,本轮新增,制备路线在上，两种成像场景在下
+AS_PMC13335771_F02,Advanced Science,10.1002/advs.75644,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335771/figure/advs75644-fig-0002/,本轮新增,显微结构及元素图居上，谱学证据居下
+AS_PMC13335771_F03,Advanced Science,10.1002/advs.75644,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335771/figure/advs75644-fig-0003/,本轮新增,灰度与伪彩阵列对应同一浓度序列
+AS_PMC13335771_F04,Advanced Science,10.1002/advs.75644,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335771/figure/advs75644-fig-0004/,本轮新增,上下重复时间序列，与下方量化对应
+AS_PMC13335771_F05,Advanced Science,10.1002/advs.75644,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335771/figure/advs75644-fig-0005/,本轮新增,灰度与增强叠图同列，组织验证放下方
+AS_PMC13335771_F06,Advanced Science,10.1002/advs.75644,FIGURE 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335771/figure/advs75644-fig-0006/,本轮新增,理论构型分列，底部示意解释弛豫差别
+AS_PMC13335788_F01,Advanced Science,10.1002/advs.202600071,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335788/figure/advs75692-fig-0001/,本轮新增,沿环形路径交代组装与信号转换
+AS_PMC13335788_F02,Advanced Science,10.1002/advs.202600071,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335788/figure/advs75692-fig-0002/,本轮新增,粒子视野和大小统计并列，再展示刺激响应
+AS_PMC13335788_F03,Advanced Science,10.1002/advs.202600071,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335788/figure/advs75692-fig-0003/,本轮新增,时间线、影像序列、信号曲线分两组重复
+AS_PMC13335788_F04,Advanced Science,10.1002/advs.202600071,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335788/figure/advs75692-fig-0004/,本轮新增,上下分组沿用同一套流程及定量版式
+AS_PMC13335788_F05,Advanced Science,10.1002/advs.202600071,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335788/figure/advs75692-fig-0005/,本轮新增,标定曲线与模体图过渡到实测时间序列
+AS_PMC13335931_F01,Advanced Science,10.1002/advs.75664,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335931/figure/advs75664-fig-0001/,本轮新增,分子开关在上，响应的谱线与对照表在下
+AS_PMC13335931_F02,Advanced Science,10.1002/advs.75664,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335931/figure/advs75664-fig-0002/,本轮新增,按酸碱度排图，右侧给荧光定量
+AS_PMC13335931_F03,Advanced Science,10.1002/advs.75664,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335931/figure/advs75664-fig-0003/,本轮新增,化学转换串联，下面区分光谱和时间响应
+AS_PMC13335931_F04,Advanced Science,10.1002/advs.75664,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335931/figure/advs75664-fig-0004/,本轮新增,按细胞排列通道，并用流程注明加样顺序
+AS_PMC13335931_F05,Advanced Science,10.1002/advs.75664,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13335931/figure/advs75664-fig-0005/,本轮新增,模型示意衔接区域标注影像、组织和统计
+AS_PMC13336357_F01,Advanced Science,10.1002/advs.76185,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13336357/figure/advs76185-fig-0001/,本轮新增,构象示意与谱线、能景和模型投影呼应
+AS_PMC13336357_F02,Advanced Science,10.1002/advs.76185,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13336357/figure/advs76185-fig-0002/,本轮新增,光谱族配颜色图与下方轨道解释
+AS_PMC13336357_F03,Advanced Science,10.1002/advs.76185,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13336357/figure/advs76185-fig-0003/,本轮新增,淬灭曲线和构象模型相邻但保留各自坐标
+AS_PMC13336357_F04,Advanced Science,10.1002/advs.76185,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13336357/figure/advs76185-fig-0004/,本轮新增,通道逐行、时间逐列，同时给共定位和定量
+AS_PMC13336357_F05,Advanced Science,10.1002/advs.76185,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13336357/figure/advs76185-fig-0005/,本轮新增,分布过程示意接动物时序与终点组织
+AS_PMC13373897_F01,Advanced Science,10.1002/advs.76679,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13373897/figure/advs76679-fig-0001/,本轮新增,化学识别机制与脑内双通道画在两层
+AS_PMC13373897_F02,Advanced Science,10.1002/advs.76679,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13373897/figure/advs76679-fig-0002/,本轮新增,同尺度谱线与拟合分行，底部给转换路径
+AS_PMC13373897_F03,Advanced Science,10.1002/advs.76679,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13373897/figure/advs76679-fig-0003/,本轮新增,两个实验均以通道图阵列接配对柱图
+AS_PMC13373897_F04,Advanced Science,10.1002/advs.76679,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13373897/figure/advs76679-fig-0004/,本轮新增,剂量序列连接通道分布，另组给干预对照
+AS_PMC13373897_F05,Advanced Science,10.1002/advs.76679,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13373897/figure/advs76679-fig-0005/,本轮新增,两组通道各按时间展开，右侧分别量化
+AS_PMC13374536_F01,Advanced Science,10.1002/advs.76419,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13374536/figure/advs76419-fig-0001/,本轮新增,液滴环境示意配发光比值和分子结构
+AS_PMC13374536_F02,Advanced Science,10.1002/advs.76419,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13374536/figure/advs76419-fig-0002/,本轮新增,候选编号贯穿柱图、谱线与热图
+AS_PMC13374536_F03,Advanced Science,10.1002/advs.76419,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13374536/figure/advs76419-fig-0003/,本轮新增,从液滴分割到比值分布，再回查原始通道
+AS_PMC13374536_F04,Advanced Science,10.1002/advs.76419,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13374536/figure/advs76419-fig-0004/,本轮新增,保留同一ROI的多通道图，下接散点和排序
+AS_PMC13374536_F05,Advanced Science,10.1002/advs.76419,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13374536/figure/advs76419-fig-0005/,本轮新增,实像、扩大比值图与组间统计相互定位
+AS_PMC13398131_F01,Advanced Science,10.1002/advs.76683,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13398131/figure/advs76683-fig-0001/,本轮新增,触觉任务概念接器件结构、光学与电学测量
+AS_PMC13398131_F02,Advanced Science,10.1002/advs.76683,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13398131/figure/advs76683-fig-0002/,本轮新增,结构和掺杂图配时序显微条带与双量读出
+AS_PMC13398131_F03,Advanced Science,10.1002/advs.76683,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13398131/figure/advs76683-fig-0003/,本轮新增,突触类比接脉冲输入与器件响应
+AS_PMC13398131_F04,Advanced Science,10.1002/advs.76683,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13398131/figure/advs76683-fig-0004/,本轮新增,编码示意接逐字符脉冲、解码与实物图样
+AS_PMC13398131_F05,Advanced Science,10.1002/advs.76683,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13398131/figure/advs76683-fig-0005/,本轮新增,手部情景接不同刺激和最终分类结果
+AS_PMC13398138_F01,Advanced Science,10.1002/advs.76799,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13398138/figure/advs76799-fig-0001/,本轮新增,探针几何与晶体取向搭配相图和电阻曲线
+AS_PMC13398138_F02,Advanced Science,10.1002/advs.76799,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13398138/figure/advs76799-fig-0002/,本轮新增,场强响应配时域和频域插图
+AS_PMC13398138_F03,Advanced Science,10.1002/advs.76799,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13398138/figure/advs76799-fig-0003/,本轮新增,逐场强的实测纹理与模拟图并排
+AS_PMC13398138_F04,Advanced Science,10.1002/advs.76799,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13398138/figure/advs76799-fig-0004/,本轮新增,模型畴图按场强排列，叠合计数分布
+AS_PMC13445333_F01,Advanced Science,10.1002/advs.77010,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13445333/figure/advs77010-fig-0001/,本轮新增,谱窗说明接成像叠图和方法对照
+AS_PMC13445333_F02,Advanced Science,10.1002/advs.77010,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13445333/figure/advs77010-fig-0002/,本轮新增,候选结构对应信号图与量化柱
+AS_PMC13445333_F03,Advanced Science,10.1002/advs.77010,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13445333/figure/advs77010-fig-0003/,本轮新增,理化表征四格分开尺寸、保留时间和形貌
+AS_PMC13445333_F04,Advanced Science,10.1002/advs.77010,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13445333/figure/advs77010-fig-0004/,本轮新增,浓度模体阵列配标定和耐受性数据
+AS_PMC13445333_F05,Advanced Science,10.1002/advs.77010,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13445333/figure/advs77010-fig-0005/,本轮新增,动物扫描到器官分布按空间尺度展开
+AS_PMC13482944_F01,Advanced Science,10.1002/advs.76876,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13482944/figure/advs76876-fig-0001/,本轮新增,CPU与QPU画反馈环，终端另画能量曲线
+AS_PMC13482944_F02,Advanced Science,10.1002/advs.76876,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13482944/figure/advs76876-fig-0002/,本轮新增,芯片版图和实物对应，旁列调制响应
+AS_PMC13482944_F03,Advanced Science,10.1002/advs.76876,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13482944/figure/advs76876-fig-0003/,本轮新增,分开实部虚部，下面展示迭代收敛
+AS_PMC13482944_F04,Advanced Science,10.1002/advs.76876,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13482944/figure/advs76876-fig-0004/,本轮新增,迭代轨迹与距离扫描、理论残差分开
+AS_PMC13482944_F05,Advanced Science,10.1002/advs.76876,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13482944/figure/advs76876-fig-0005/,本轮新增,芯片功能区配光谱和能量残差
+AS_PMC13502272_F01,Advanced Science,10.1002/advs.77099,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502272/figure/advs77099-fig-0001/,本轮新增,主图用层叠透视，侧边拆解可观测量
+AS_PMC13502272_F02,Advanced Science,10.1002/advs.77099,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502272/figure/advs77099-fig-0002/,本轮新增,微结构几何逐级落到场图与剖线
+AS_PMC13502272_F03,Advanced Science,10.1002/advs.77099,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502272/figure/advs77099-fig-0003/,本轮新增,台架示意接四种介质的同视角场图
+AS_PMC13502272_F04,Advanced Science,10.1002/advs.77099,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502272/figure/advs77099-fig-0004/,本轮新增,由像斑到方差的计算链配介质对照
+AS_PMC13502272_F05,Advanced Science,10.1002/advs.77099,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502272/figure/advs77099-fig-0005/,本轮新增,空间采样示意接多斜率响应和灵敏度
+AS_PMC13502272_F06,Advanced Science,10.1002/advs.77099,FIGURE 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502272/figure/advs77099-fig-0006/,本轮新增,场图、拟合与消光量化分层
+AS_PMC13502347_F01,Advanced Science,10.1002/advs.77082,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502347/figure/advs77082-fig-0001/,本轮新增,动态场景经事件感知再接网络与输出
+AS_PMC13502347_F02,Advanced Science,10.1002/advs.77082,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502347/figure/advs77082-fig-0002/,本轮新增,分三幅交代不同物理光路
+AS_PMC13502347_F03,Advanced Science,10.1002/advs.77082,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502347/figure/advs77082-fig-0003/,本轮新增,并行追踪和重建分支在输出端汇合
+AS_PMC13502347_F04,Advanced Science,10.1002/advs.77082,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502347/figure/advs77082-fig-0004/,本轮新增,输入、真值和重建字符逐格对应
+AS_PMC13502347_F05,Advanced Science,10.1002/advs.77082,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502347/figure/advs77082-fig-0005/,本轮新增,同一数字序列在三组图中逐帧对应
+AS_PMC13502347_F07,Advanced Science,10.1002/advs.77082,FIGURE 7,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502347/figure/advs77082-fig-0007/,本轮新增,轨迹在上，下方按时刻对齐输入和恢复
+AS_PMC13502355_F01,Advanced Science,10.1002/advs.77355,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502355/figure/advs77355-fig-0001/,本轮新增,形貌、表面性质与弛豫读数分开
+AS_PMC13502355_F02,Advanced Science,10.1002/advs.77355,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502355/figure/advs77355-fig-0002/,本轮新增,细胞类型和通道并排，下接时间读数
+AS_PMC13502355_F03,Advanced Science,10.1002/advs.77355,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502355/figure/advs77355-fig-0003/,本轮新增,三组时序各配独立量化图
+AS_PMC13502355_F04,Advanced Science,10.1002/advs.77355,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502355/figure/advs77355-fig-0004/,本轮新增,编码解码对称路径标出体积和跳连
+AS_PMC13502355_F05,Advanced Science,10.1002/advs.77355,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13502355/figure/advs77355-fig-0005/,本轮新增,病例为列，真实掩膜到三维轮廓为行
+AS_PMC13534785_F01,Advanced Science,10.1002/advs.77545,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13534785/figure/advs77545-fig-0001/,本轮新增,分子模块按功能着色后给结构候选
+AS_PMC13534785_F02,Advanced Science,10.1002/advs.77545,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13534785/figure/advs77545-fig-0002/,本轮新增,浓度比较配条带和荧光谱
+AS_PMC13534785_F03,Advanced Science,10.1002/advs.77545,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13534785/figure/advs77545-fig-0003/,本轮新增,共定位图阵配时间与剂量曲线
+AS_PMC13534785_F04,Advanced Science,10.1002/advs.77545,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13534785/figure/advs77545-fig-0004/,本轮新增,重复条带加对应量化，各组独立
+AS_PMC13534785_F05,Advanced Science,10.1002/advs.77545,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13534785/figure/advs77545-fig-0005/,本轮新增,影像时序、给药时间线和行为轨迹分层
+AS_PMC13547703_F02,Advanced Science,10.1002/advs.77509,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547703/figure/advs77509-fig-0002/,本轮新增,供受体结构居首，后接光谱寿命
+AS_PMC13547703_F03,Advanced Science,10.1002/advs.77509,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547703/figure/advs77509-fig-0003/,本轮新增,显微形貌配多介质稳定性曲线
+AS_PMC13547703_F04,Advanced Science,10.1002/advs.77509,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547703/figure/advs77509-fig-0004/,本轮新增,各时刻视野、局部和谱线同列
+AS_PMC13547703_F05,Advanced Science,10.1002/advs.77509,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547703/figure/advs77509-fig-0005/,本轮新增,谱线、双通道图和机制卡通分层
+AS_PMC13547703_F06,Advanced Science,10.1002/advs.77509,FIGURE 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547703/figure/advs77509-fig-0006/,本轮新增,编号区域与对应波谱同列
+AS_PMC13547721_F01,Advanced Science,10.1002/advs.77508,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547721/figure/advs77508-fig-0001/,本轮新增,临床场景周围展开胶囊功能
+AS_PMC13547721_F02,Advanced Science,10.1002/advs.77508,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547721/figure/advs77508-fig-0002/,本轮新增,部件平铺、组装箭头和硬币比例尺
+AS_PMC13547721_F03,Advanced Science,10.1002/advs.77508,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547721/figure/advs77508-fig-0003/,本轮新增,实物台架配框图、热像和升温曲线
+AS_PMC13547721_F04,Advanced Science,10.1002/advs.77508,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547721/figure/advs77508-fig-0004/,本轮新增,线圈几何配场分布、剖线与控制图
+AS_PMC13547721_F05,Advanced Science,10.1002/advs.77508,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547721/figure/advs77508-fig-0005/,本轮新增,目标流程按时间对应两种视野
+AS_PMC13547721_F06,Advanced Science,10.1002/advs.77508,FIGURE 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13547721/figure/advs77508-fig-0006/,本轮新增,组织处理沿折返路径走到显微观察
+AS_PMC13616244_F01,Advanced Science,10.1002/advs.77830,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13616244/figure/advs77830-fig-0001/,本轮新增,代谢示意、测量时间轴和实际工作照分层
+AS_PMC13616244_F02,Advanced Science,10.1002/advs.77830,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13616244/figure/advs77830-fig-0002/,本轮新增,两种模态共标组织轮廓并给病理局部
+AS_PMC13616244_F03,Advanced Science,10.1002/advs.77830,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13616244/figure/advs77830-fig-0003/,本轮新增,pH图中轮廓对应谱线和区域统计
+AS_PMC13616244_F04,Advanced Science,10.1002/advs.77830,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13616244/figure/advs77830-fig-0004/,本轮新增,两种代谢物时序并列，再取动力学曲线
+AS_PMC13616244_F05,Advanced Science,10.1002/advs.77830,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13616244/figure/advs77830-fig-0005/,本轮新增,空间摄取图配时间曲线和局部参数
+AS_PMC13616244_F06,Advanced Science,10.1002/advs.77830,FIGURE 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13616244/figure/advs77830-fig-0006/,本轮新增,两组相关矩阵再拆成配对散点
+AS_PMC13690980_F01,Advanced Science,10.1002/advs.78383,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690980/figure/advs78383-fig-0001/,本轮新增,分辨率权衡和应用背景接编码光路
+AS_PMC13690980_F02,Advanced Science,10.1002/advs.78383,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690980/figure/advs78383-fig-0002/,本轮新增,编码与解码两端对应场景和示例
+AS_PMC13690980_F03,Advanced Science,10.1002/advs.78383,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690980/figure/advs78383-fig-0003/,本轮新增,色卡重建配区块光谱与线对测试
+AS_PMC13690980_F04,Advanced Science,10.1002/advs.78383,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690980/figure/advs78383-fig-0004/,本轮新增,逐波段阵列和自然场景逐帧对照
+AS_PMC13690980_F05,Advanced Science,10.1002/advs.78383,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690980/figure/advs78383-fig-0005/,本轮新增,动态微球图接定位轨迹及误差分布
+AS_PMC13690980_F06,Advanced Science,10.1002/advs.78383,FIGURE 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690980/figure/advs78383-fig-0006/,本轮新增,火焰图像按元素和通道对齐，与光谱仪比较
+AS_PMC13720271_F01,Advanced Science,10.1002/advs.78428,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13720271/figure/advs78428-fig-0001/,本轮新增,实物尺度对照旁展开电路层叠
+AS_PMC13720271_F03,Advanced Science,10.1002/advs.78428,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13720271/figure/advs78428-fig-0003/,本轮新增,顶视与侧视区分姿态，右列排步态
+AS_PMC13720271_F04,Advanced Science,10.1002/advs.78428,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13720271/figure/advs78428-fig-0004/,本轮新增,设计选择到性能为多对多依赖图
+AS_PMC13720271_F05,Advanced Science,10.1002/advs.78428,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13720271/figure/advs78428-fig-0005/,本轮新增,时间线主干分出原型试验和修订
+AS_PMC13720271_F06,Advanced Science,10.1002/advs.78428,FIGURE 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13720271/figure/advs78428-fig-0006/,本轮新增,刚度方案为行，几何状态与视角为列
+AS_PMC13748906_F01,Advanced Science,10.1002/advs.78676,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13748906/figure/advs78676-fig-0001/,本轮新增,能级过程接传输曲线、光路和样品
+AS_PMC13748906_F02,Advanced Science,10.1002/advs.78676,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13748906/figure/advs78676-fig-0002/,本轮新增,样品横截响应配透射率与非线性扫描
+AS_PMC13748906_F03,Advanced Science,10.1002/advs.78676,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13748906/figure/advs78676-fig-0003/,本轮新增,按假设机制分列，保持泵浦扫描坐标
+AS_PMC13748906_F04,Advanced Science,10.1002/advs.78676,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13748906/figure/advs78676-fig-0004/,本轮新增,同一颗粒的白光图、信号图与截线相邻
+AS_PMC13748906_F05,Advanced Science,10.1002/advs.78676,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13748906/figure/advs78676-fig-0005/,本轮新增,由白光全景经局部信号定位到解释图
+AS_PMC13749010_F01,Advanced Science,10.1002/advs.78729,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13749010/figure/advs78729-fig-0001/,本轮新增,两候选结构与碰撞截面一一对应
+AS_PMC13749010_F02,Advanced Science,10.1002/advs.78729,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13749010/figure/advs78729-fig-0002/,本轮新增,同两候选按缓冲液和辐照条件逐行比较
+AS_PMC13749010_F03,Advanced Science,10.1002/advs.78729,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13749010/figure/advs78729-fig-0003/,本轮新增,同两结构左右对应，吸收与恢复上下区分
+AS_PMC13749010_F04,Advanced Science,10.1002/advs.78729,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13749010/figure/advs78729-fig-0004/,本轮新增,通道合并图接常氧低氧分组统计
+AS_PMC13749010_F05,Advanced Science,10.1002/advs.78729,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13749010/figure/advs78729-fig-0005/,本轮新增,动物时序下配强度时间曲线与器官分布
+AS_PMC13752246_F02,Advanced Science,10.1002/advs.78621,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13752246/figure/advs78621-fig-0002/,本轮新增,爆炸图定位层间响应，两组通道分色
+AS_PMC13752246_F03,Advanced Science,10.1002/advs.78621,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13752246/figure/advs78621-fig-0003/,本轮新增,器件剖面接单脉冲与累积响应
+AS_PMC13752246_F04,Advanced Science,10.1002/advs.78621,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13752246/figure/advs78621-fig-0004/,本轮新增,双模态输入到分类器，矩阵按输入组合比较
+AS_PMC13752246_F05,Advanced Science,10.1002/advs.78621,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13752246/figure/advs78621-fig-0005/,本轮新增,分拣系统实物与刺激响应、判别矩阵配对
+AS_PMC13806091_F01,Advanced Science,10.1002/advs.78861,FIGURE 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13806091/figure/advs78861-fig-0001/,本轮新增,形貌与晶体谱下接不同发光读出
+AS_PMC13806091_F02,Advanced Science,10.1002/advs.78861,FIGURE 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13806091/figure/advs78861-fig-0002/,本轮新增,受力台架、发光字符与强度空间图对应
+AS_PMC13806091_F03,Advanced Science,10.1002/advs.78861,FIGURE 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13806091/figure/advs78861-fig-0003/,本轮新增,温变发射谱配峰位拟合和能级解释
+AS_PMC13806091_F04,Advanced Science,10.1002/advs.78861,FIGURE 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13806091/figure/advs78861-fig-0004/,本轮新增,高压光路配瀑布谱及峰位宽度拟合
+AS_PMC13806091_F05,Advanced Science,10.1002/advs.78861,FIGURE 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13806091/figure/advs78861-fig-0005/,本轮新增,两轮压缩分别画，插图保留发光照片
+AS_PMC13806091_F06,Advanced Science,10.1002/advs.78861,FIGURE 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13806091/figure/advs78861-fig-0006/,本轮新增,拉曼和衍射堆叠谱分别接参数趋势
+IF_PMC7763495_F01,Information Fusion,10.1016/j.inffus.2020.10.015,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7763495/figure/fig1/,本轮新增,以同解剖位置展示输入模态和合成像
+IF_PMC7763495_F03,Information Fusion,10.1016/j.inffus.2020.10.015,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7763495/figure/fig3/,本轮新增,编码与形变路径用异色箭头双向连接
+IF_PMC7763495_F04,Information Fusion,10.1016/j.inffus.2020.10.015,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7763495/figure/fig4/,本轮新增,上下对照卷积变体，保留偏移量位置
+IF_PMC7763495_F05,Information Fusion,10.1016/j.inffus.2020.10.015,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7763495/figure/fig5/,本轮新增,合成与误差图逐方法对齐，共用误差色条
+IF_PMC7763495_F06,Information Fusion,10.1016/j.inffus.2020.10.015,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7763495/figure/fig6/,本轮新增,棋盘格接边显示配准偏差，框色对应放大区
+IF_PMC8475498_F01,Information Fusion,10.1016/j.inffus.2021.05.006,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC8475498/figure/fig0001/,本轮新增,特征提取与筛选分阶段，有分支和聚合
+IF_PMC8475498_F02,Information Fusion,10.1016/j.inffus.2021.05.006,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC8475498/figure/fig0002/,本轮新增,同一六边形阵列着色定义各环区
+IF_PMC8475498_F03,Information Fusion,10.1016/j.inffus.2021.05.006,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC8475498/figure/fig0003/,本轮新增,两条处理支路在末端拼成特征向量
+IF_PMC8475498_F04,Information Fusion,10.1016/j.inffus.2021.05.006,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC8475498/figure/fig0004/,本轮新增,两受试者并列，从波形向下对应变换系数
+IF_PMC8475498_F05,Information Fusion,10.1016/j.inffus.2021.05.006,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC8475498/figure/fig0005/,本轮新增,四组特征采用同一组间箱线结构
+NBE_PMC10038801_F01,Nature Biomedical Engineering,10.1038/s41551-022-00953-8,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10038801/figure/Fig1/,本轮新增,相互作用机理过渡到能谱和投影视角
+NBE_PMC10038801_F02,Nature Biomedical Engineering,10.1038/s41551-022-00953-8,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10038801/figure/Fig2/,本轮新增,标明模体插孔与原子序数，比较多种重建
+NBE_PMC10038801_F03,Nature Biomedical Engineering,10.1038/s41551-022-00953-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10038801/figure/Fig3/,本轮新增,组织插孔图配逐材料误差及重建图
+NBE_PMC10038801_F04,Nature Biomedical Engineering,10.1038/s41551-022-00953-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10038801/figure/Fig4/,本轮新增,全视图和部分视图按行，共享方法列
+NBE_PMC10038801_F05,Nature Biomedical Engineering,10.1038/s41551-022-00953-8,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10038801/figure/Fig5/,本轮新增,同部位剂量叠图配结构别体积曲线
+NBE_PMC10427430_F01,Nature Biomedical Engineering,10.1038/s41551-023-01018-0,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427430/figure/Fig1/,本轮新增,手持端原理、实物和标定分区
+NBE_PMC10427430_F02,Nature Biomedical Engineering,10.1038/s41551-023-01018-0,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427430/figure/Fig2/,本轮新增,从标样转向体表，再给分布测量
+NBE_PMC10427430_F03,Nature Biomedical Engineering,10.1038/s41551-023-01018-0,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427430/figure/Fig3/,本轮新增,同一区域分通道展示，掩膜接组间统计
+NBE_PMC10427430_F04,Nature Biomedical Engineering,10.1038/s41551-023-01018-0,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427430/figure/Fig4/,本轮新增,切除标本定位到局部图和病理验证
+NBE_PMC10427430_F05,Nature Biomedical Engineering,10.1038/s41551-023-01018-0,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427430/figure/Fig5/,本轮新增,白光与偏振通道对齐，下接分区对照
+NBE_PMC10427432_F01,Nature Biomedical Engineering,10.1038/s41551-023-01062-w,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427432/figure/Fig1/,本轮新增,共注册强度和双折射图配误差分布
+NBE_PMC10427432_F02,Nature Biomedical Engineering,10.1038/s41551-023-01062-w,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427432/figure/Fig2/,本轮新增,断层、方向图与微结构照片提供多尺度对照
+NBE_PMC10427432_F03,Nature Biomedical Engineering,10.1038/s41551-023-01062-w,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427432/figure/Fig3/,本轮新增,每周图像与对应年龄散点逐列对齐
+NBE_PMC10427432_F04,Nature Biomedical Engineering,10.1038/s41551-023-01062-w,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427432/figure/Fig4/,本轮新增,分组图阵列接逐周关联与预测验证
+NBE_PMC10427432_F05,Nature Biomedical Engineering,10.1038/s41551-023-01062-w,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427432/figure/Fig5/,本轮新增,临床断层图、局部图和相关矩阵分组
+NBE_PMC10427432_F06,Nature Biomedical Engineering,10.1038/s41551-023-01062-w,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10427432/figure/Fig6/,本轮新增,个体三维眼形、多个断层与队列数据分开
+NBE_PMC10589098_F01,Nature Biomedical Engineering,10.1038/s41551-023-01095-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10589098/figure/Fig1/,本轮新增,耳部佩戴、器件剖面、实物及接口逐级对应
+NBE_PMC10589098_F02,Nature Biomedical Engineering,10.1038/s41551-023-01095-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10589098/figure/Fig2/,本轮新增,电极性能与活动干扰按测量场景分排
+NBE_PMC10589098_F03,Nature Biomedical Engineering,10.1038/s41551-023-01095-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10589098/figure/Fig3/,本轮新增,电化学响应和同步感测安排在共同实验时段
+NBE_PMC10589098_F04,Nature Biomedical Engineering,10.1038/s41551-023-01095-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10589098/figure/Fig4/,本轮新增,实验时间轴对齐频谱、乳酸和运动阶段
+NBE_PMC11250254_F01,Nature Biomedical Engineering,10.1038/s41551-024-01206-6,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11250254/figure/Fig1/,本轮新增,采集到重建再到追踪用分区保留中间产物
+NBE_PMC11250254_F02,Nature Biomedical Engineering,10.1038/s41551-024-01206-6,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11250254/figure/Fig2/,本轮新增,离体装置与长短轴视图标出局部截线
+NBE_PMC11250254_F03,Nature Biomedical Engineering,10.1038/s41551-024-01206-6,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11250254/figure/Fig3/,本轮新增,探头方向在两模态视图间作空间桥接
+NBE_PMC11250254_F04,Nature Biomedical Engineering,10.1038/s41551-024-01206-6,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11250254/figure/Fig4/,本轮新增,切面与局部血管图用框线定位
+NBE_PMC11250254_F05,Nature Biomedical Engineering,10.1038/s41551-024-01206-6,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11250254/figure/Fig5/,本轮新增,分视轴叠加分辨率曲线和阈值线
+NBE_PMC11250254_F06,Nature Biomedical Engineering,10.1038/s41551-024-01206-6,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11250254/figure/Fig6/,本轮新增,全景速度图配方向放大、剖线与组间统计
+NBE_PMC11250366_F01,Nature Biomedical Engineering,10.1038/s41551-023-01155-6,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11250366/figure/Fig1/,本轮新增,显微光路和采样调制步骤分区
+NBE_PMC11250366_F02,Nature Biomedical Engineering,10.1038/s41551-023-01155-6,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11250366/figure/Fig2/,本轮新增,点扩散形态与成像深度按位置配对
+NBE_PMC11250366_F03,Nature Biomedical Engineering,10.1038/s41551-023-01155-6,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11250366/figure/Fig3/,本轮新增,神经活动全景框选单元，下面接时间轨迹
+NBE_PMC11250366_F04,Nature Biomedical Engineering,10.1038/s41551-023-01155-6,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11250366/figure/Fig4/,本轮新增,框色追踪血管位置，局部序列按时间读
+NBE_PMC11357987_F01,Nature Biomedical Engineering,10.1038/s41551-023-01117-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11357987/figure/Fig1/,本轮新增,由模型方程、观测序列过渡到单步预测误差
+NBE_PMC11357987_F02,Nature Biomedical Engineering,10.1038/s41551-023-01117-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11357987/figure/Fig2/,本轮新增,箱线与三角比较矩阵成对排成三行
+NBE_PMC11357987_F03,Nature Biomedical Engineering,10.1038/s41551-023-01117-y,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11357987/figure/Fig3/,本轮新增,沿用另一模态的行列和显著性编码
+NBE_PMC11357987_F04,Nature Biomedical Engineering,10.1038/s41551-023-01117-y,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11357987/figure/Fig4/,本轮新增,不同聚合机制各配分布、关联和误差
+NBE_PMC12092260_F02,Nature Biomedical Engineering,10.1038/s41551-024-01247-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12092260/figure/Fig2/,本轮新增,手部定位图将四处血管视图连回身体位置
+NBE_PMC12092260_F03,Nature Biomedical Engineering,10.1038/s41551-024-01247-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12092260/figure/Fig3/,本轮新增,舌面定位框连接俯视、侧视和分深度视图
+NBE_PMC12092260_F04,Nature Biomedical Engineering,10.1038/s41551-024-01247-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12092260/figure/Fig4/,本轮新增,腕部与甲床分两层，各带体表定位
+NBE_PMC12092260_F05,Nature Biomedical Engineering,10.1038/s41551-024-01247-x,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12092260/figure/Fig5/,本轮新增,按采集速度横排同区图像以观察细节保留
+NBE_PMC12092260_F06,Nature Biomedical Engineering,10.1038/s41551-024-01247-x,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12092260/figure/Fig6/,本轮新增,实验动作、连续血管图和功能响应分层
+NBE_PMC12705451_F01,Nature Biomedical Engineering,10.1038/s41551-025-01421-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12705451/figure/Fig1/,本轮新增,传统染色与虚拟染色分两条路径评价
+NBE_PMC12705451_F02,Nature Biomedical Engineering,10.1038/s41551-025-01421-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12705451/figure/Fig2/,本轮新增,三张组织例图接评分散点与混淆矩阵
+NBE_PMC12705451_F03,Nature Biomedical Engineering,10.1038/s41551-025-01421-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12705451/figure/Fig3/,本轮新增,按评估项目分列一致性象限图
+NBE_PMC12705451_F04,Nature Biomedical Engineering,10.1038/s41551-025-01421-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12705451/figure/Fig4/,本轮新增,肺组织样本同场景并排然后给检测统计
+NBE_PMC12705451_F05,Nature Biomedical Engineering,10.1038/s41551-025-01421-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12705451/figure/Fig5/,本轮新增,用重复象限区分样本难度和评审维度
+NBE_PMC12705451_F06,Nature Biomedical Engineering,10.1038/s41551-025-01421-9,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12705451/figure/Fig6/,本轮新增,上方质评流程接多个模型置信度统计
+NBE_PMC12920086_F01,Nature Biomedical Engineering,10.1038/s41551-025-01461-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920086/figure/Fig1/,本轮新增,颜色贯穿电流轨迹、分布和剂量响应
+NBE_PMC12920086_F02,Nature Biomedical Engineering,10.1038/s41551-025-01461-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920086/figure/Fig2/,本轮新增,细胞簇局部放大与下方时间记录对应
+NBE_PMC12920086_F03,Nature Biomedical Engineering,10.1038/s41551-025-01461-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920086/figure/Fig3/,本轮新增,由组织定位到记录轨迹与视觉读出
+NBE_PMC12920086_F04,Nature Biomedical Engineering,10.1038/s41551-025-01461-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920086/figure/Fig4/,本轮新增,听觉系统定位接单元反应与群体分布
+NBE_PMC12920088_F01,Nature Biomedical Engineering,10.1038/s41551-025-01465-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920088/figure/Fig1/,本轮新增,细胞沿血管位置示意配定位图和计数
+NBE_PMC12920088_F02,Nature Biomedical Engineering,10.1038/s41551-025-01465-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920088/figure/Fig2/,本轮新增,计数与速度地图并列，下方是按个体的读数
+NBE_PMC12920088_F03,Nature Biomedical Engineering,10.1038/s41551-025-01465-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920088/figure/Fig3/,本轮新增,放大血管区并标局部方向和角度
+NBE_PMC12920088_F04,Nature Biomedical Engineering,10.1038/s41551-025-01465-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920088/figure/Fig4/,本轮新增,脑区坐标对应刺激前后响应时间窗
+NBE_PMC12920088_F05,Nature Biomedical Engineering,10.1038/s41551-025-01465-x,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920088/figure/Fig5/,本轮新增,同刺激时刻上下对照，两深度分开量化
+NBE_PMC12920088_F06,Nature Biomedical Engineering,10.1038/s41551-025-01465-x,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920088/figure/Fig6/,本轮新增,取材时间线连接离体响应与机制解释
+NBE_PMC12920095_F01,Nature Biomedical Engineering,10.1038/s41551-025-01462-0,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920095/figure/Fig1/,本轮新增,探头剖面与实物居上，同处断层与表面图居下
+NBE_PMC12920095_F02,Nature Biomedical Engineering,10.1038/s41551-025-01462-0,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920095/figure/Fig2/,本轮新增,标本定位线与下方组织切面相对应
+NBE_PMC12920095_F03,Nature Biomedical Engineering,10.1038/s41551-025-01462-0,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920095/figure/Fig3/,本轮新增,黏膜类别成行，分模态标出对应层
+NBE_PMC12920095_F04,Nature Biomedical Engineering,10.1038/s41551-025-01462-0,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920095/figure/Fig4/,本轮新增,投影图、结构图和血管图按病例纵排
+NBE_PMC12920095_F05,Nature Biomedical Engineering,10.1038/s41551-025-01462-0,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920095/figure/Fig5/,本轮新增,表面纹理、标记位置与病理断层衔接
+NBE_PMC12920095_F06,Nature Biomedical Engineering,10.1038/s41551-025-01462-0,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920095/figure/Fig6/,本轮新增,分开培训与两轮测试，流带显示判读变化
+NBE_PMC12920100_F01,Nature Biomedical Engineering,10.1038/s41551-025-01457-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920100/figure/Fig1/,本轮新增,扫描器剖面与实物同列，拆出线圈几何
+NBE_PMC12920100_F02,Nature Biomedical Engineering,10.1038/s41551-025-01457-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920100/figure/Fig2/,本轮新增,两种绕组的结构和人体场图逐列配对
+NBE_PMC12920100_F03,Nature Biomedical Engineering,10.1038/s41551-025-01457-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920100/figure/Fig3/,本轮新增,六种轴组合使用相同阈值和工作区域坐标
+NBE_PMC12920100_F04,Nature Biomedical Engineering,10.1038/s41551-025-01457-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920100/figure/Fig4/,本轮新增,头线圈拆解实照配场图和切片
+NBE_PMC12920100_F06,Nature Biomedical Engineering,10.1038/s41551-025-01457-x,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12920100/figure/Fig6/,本轮新增,两台设备以相同视野和放大区域比较
+NBE_PMC13278957_F02,Nature Biomedical Engineering,10.1038/s41551-025-01496-4,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13278957/figure/Fig2/,本轮新增,分画背景抑制与成像，配局部放大
+NBE_PMC13278957_F03,Nature Biomedical Engineering,10.1038/s41551-025-01496-4,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13278957/figure/Fig3/,本轮新增,检测流程从原图到候选；模拟和实点作验证
+NBE_PMC13278957_F04,Nature Biomedical Engineering,10.1038/s41551-025-01496-4,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13278957/figure/Fig4/,本轮新增,扫描网格、病理区域与计数分布三段
+NBE_PMC13472866_F03,Nature Biomedical Engineering,10.1038/s41551-025-01585-4,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472866/figure/Fig3/,本轮新增,器官光谱用小多图，跨物种结果另列
+NBE_PMC13472866_F04,Nature Biomedical Engineering,10.1038/s41551-025-01585-4,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472866/figure/Fig4/,本轮新增,各物种对用距离矩阵共用组织标签
+NBE_PMC13472866_F05,Nature Biomedical Engineering,10.1038/s41551-025-01585-4,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472866/figure/Fig5/,本轮新增,两状态的光谱偏移在各物种并列对照
+NBE_PMC13472866_F06,Nature Biomedical Engineering,10.1038/s41551-025-01585-4,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472866/figure/Fig6/,本轮新增,颜色和动物图标标识跨域学习方向
+NBE_PMC13472866_F07,Nature Biomedical Engineering,10.1038/s41551-025-01585-4,Fig. 7,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472866/figure/Fig7/,本轮新增,器官为列、迁移组合为行，叠合密度轮廓
+NBE_PMC13472866_F08,Nature Biomedical Engineering,10.1038/s41551-025-01585-4,Fig. 8,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472866/figure/Fig8/,本轮新增,跨物种训练设计与逐器官分割指标同页
+NBE_PMC13472943_F01,Nature Biomedical Engineering,10.1038/s41551-025-01598-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472943/figure/Fig1/,本轮新增,小图分解链接预测与负样本构造
+NBE_PMC13472943_F02,Nature Biomedical Engineering,10.1038/s41551-025-01598-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472943/figure/Fig2/,本轮新增,四色示例网络接多任务性能矩阵
+NBE_PMC13472943_F03,Nature Biomedical Engineering,10.1038/s41551-025-01598-z,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472943/figure/Fig3/,本轮新增,节点度分层散点接扰动前后性能
+NBE_PMC13472943_F04,Nature Biomedical Engineering,10.1038/s41551-025-01598-z,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472943/figure/Fig4/,本轮新增,按任务分列方法差异，下方补计算开销
+NBE_PMC13472943_F05,Nature Biomedical Engineering,10.1038/s41551-025-01598-z,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472943/figure/Fig5/,本轮新增,各任务独立小图保留其指标
+NBE_PMC13472943_F06,Nature Biomedical Engineering,10.1038/s41551-025-01598-z,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13472943/figure/Fig6/,本轮新增,候选排名条图旁绘具体关系路径
+NBE_PMC13672120_F01,Nature Biomedical Engineering,10.1038/s41551-025-01542-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13672120/figure/Fig1/,本轮新增,时间线引导代表影像、细胞群和定量
+NBE_PMC13672120_F02,Nature Biomedical Engineering,10.1038/s41551-025-01542-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13672120/figure/Fig2/,本轮新增,流程概览与批次图像及定量分层
+NBE_PMC13672120_F03,Nature Biomedical Engineering,10.1038/s41551-025-01542-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13672120/figure/Fig3/,本轮新增,移植流程和时间曲线接组织空间定位
+NBE_PMC13672120_F04,Nature Biomedical Engineering,10.1038/s41551-025-01542-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13672120/figure/Fig4/,本轮新增,按指标分面的时间曲线配末端统计
+NBE_PMC9991903_F01,Nature Biomedical Engineering,10.1038/s41551-022-00971-6,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC9991903/figure/Fig1/,本轮新增,先比较舒张收缩几何，后给植入图与影像
+NBE_PMC9991903_F02,Nature Biomedical Engineering,10.1038/s41551-022-00971-6,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC9991903/figure/Fig2/,本轮新增,呼吸两相断面配有无辅助的时间扫描
+NBE_PMC9991903_F03,Nature Biomedical Engineering,10.1038/s41551-022-00971-6,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC9991903/figure/Fig3/,本轮新增,连续波形与按实验单位汇总的柱图分开
+NBE_PMC9991903_F04,Nature Biomedical Engineering,10.1038/s41551-022-00971-6,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC9991903/figure/Fig4/,本轮新增,控制信号回路接同步与独立驱动对照
+NBE_PMC9991903_F05,Nature Biomedical Engineering,10.1038/s41551-022-00971-6,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC9991903/figure/Fig5/,本轮新增,三种驱动条件对齐波形和血气采样点
+NBE_PMC9991903_F06,Nature Biomedical Engineering,10.1038/s41551-022-00971-6,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC9991903/figure/Fig6/,本轮新增,实测时序解释下方相位相关散点
+NCS_PMC10766509_F01,Nature Computational Science,10.1038/s43588-023-00428-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766509/figure/Fig1/,本轮新增,采样迭代循环、过渡构型与预测验证相连
+NCS_PMC10766509_F02,Nature Computational Science,10.1038/s43588-023-00428-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766509/figure/Fig2/,本轮新增,输入重要性导向简化公式，再检验预测
+NCS_PMC10766509_F03,Nature Computational Science,10.1038/s43588-023-00428-z,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766509/figure/Fig3/,本轮新增,晶核构型、与模型一致性和能景分层
+NCS_PMC10766509_F05,Nature Computational Science,10.1038/s43588-023-00428-z,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766509/figure/Fig5/,本轮新增,沿解离路径排构型，下方用聚类区分路径
+NCS_PMC10766510_F01,Nature Computational Science,10.1038/s43588-022-00249-6,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766510/figure/Fig1/,本轮新增,中心编码器连到潜空间及多种读出
+NCS_PMC10766510_F02,Nature Computational Science,10.1038/s43588-022-00249-6,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766510/figure/Fig2/,本轮新增,标出模拟数据变化区，比较三种嵌入
+NCS_PMC10766510_F03,Nature Computational Science,10.1038/s43588-022-00249-6,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766510/figure/Fig3/,本轮新增,配对位置图接二维投影和路径高亮
+NCS_PMC10766510_F04,Nature Computational Science,10.1038/s43588-022-00249-6,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766510/figure/Fig4/,本轮新增,在相同样本旁对齐嵌入、标志图和输出
+NCS_PMC10766510_F05,Nature Computational Science,10.1038/s43588-022-00249-6,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766510/figure/Fig5/,本轮新增,按长度排相对活性，第三变量由色标显示
+NCS_PMC10766510_F06,Nature Computational Science,10.1038/s43588-022-00249-6,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766510/figure/Fig6/,本轮新增,采样点叠在潜空间等值线上，右下列排名
+NCS_PMC10766515_F01,Nature Computational Science,10.1038/s43588-021-00125-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766515/figure/Fig1/,本轮新增,地理输入经嵌入聚类，输出地图和时序
+NCS_PMC10766515_F02,Nature Computational Science,10.1038/s43588-021-00125-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766515/figure/Fig2/,本轮新增,各州一行，对齐嵌入、地图、平均时序
+NCS_PMC10766515_F03,Nature Computational Science,10.1038/s43588-021-00125-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766515/figure/Fig3/,本轮新增,州尺度转都市局部，保持聚类色码
+NCS_PMC10766515_F04,Nature Computational Science,10.1038/s43588-021-00125-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766515/figure/Fig4/,本轮新增,人口特征与地区形成对齐堆叠比例网格
+NCS_PMC10766515_F05,Nature Computational Science,10.1038/s43588-021-00125-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766515/figure/Fig5/,本轮新增,各群组分行共享日期轴，中位数配四分位带
+NCS_PMC10766516_F01,Nature Computational Science,10.1038/s43588-022-00371-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766516/figure/Fig1/,本轮新增,模型验证设回路，旁边用集合图交代数据库
+NCS_PMC10766516_F02,Nature Computational Science,10.1038/s43588-022-00371-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766516/figure/Fig2/,本轮新增,按子集堆叠误差，一致性另画散点
+NCS_PMC10766516_F03,Nature Computational Science,10.1038/s43588-022-00371-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766516/figure/Fig3/,本轮新增,横条按总误差排序，标总值并拆分来源
+NCS_PMC10766516_F04,Nature Computational Science,10.1038/s43588-022-00371-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766516/figure/Fig4/,本轮新增,两个子集用并列条，汇总误差用折线
+NCS_PMC10766516_F05,Nature Computational Science,10.1038/s43588-022-00371-5,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766516/figure/Fig5/,本轮新增,两种物理系统并列叠加理论势能曲线
+NCS_PMC10766517_F01,Nature Computational Science,10.1038/s43588-023-00417-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766517/figure/Fig1/,本轮新增,组织切片由原区域放大后接三维定位
+NCS_PMC10766517_F02,Nature Computational Science,10.1038/s43588-023-00417-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766517/figure/Fig2/,本轮新增,将细胞位置在整体与切片中重复编码
+NCS_PMC10766517_F05,Nature Computational Science,10.1038/s43588-023-00417-2,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766517/figure/Fig5/,本轮新增,出度、入度、距离分别画两组密度
+NCS_PMC10766517_F06,Nature Computational Science,10.1038/s43588-023-00417-2,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766517/figure/Fig6/,本轮新增,按真实时间标注同视角快照观察传播
+NCS_PMC10766518_F01,Nature Computational Science,10.1038/s43588-022-00263-8,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766518/figure/Fig1/,本轮新增,分类几何逐步加维，回路交代继续筛选
+NCS_PMC10766518_F02,Nature Computational Science,10.1038/s43588-022-00263-8,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766518/figure/Fig2/,本轮新增,精度曲线接局部群体投影矩阵
+NCS_PMC10766518_F03,Nature Computational Science,10.1038/s43588-022-00263-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766518/figure/Fig3/,本轮新增,规模性能与重复投影接汇总热图
+NCS_PMC10766518_F04,Nature Computational Science,10.1038/s43588-022-00263-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766518/figure/Fig4/,本轮新增,分类准确率搭配按标记拆出的同坐标投影
+NCS_PMC10766518_F05,Nature Computational Science,10.1038/s43588-022-00263-8,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766518/figure/Fig5/,本轮新增,疾病与健康的类别地图和误差曲线共列
+NCS_PMC10766518_F06,Nature Computational Science,10.1038/s43588-022-00263-8,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766518/figure/Fig6/,本轮新增,选基因过程配相关矩阵和个别分布
+NCS_PMC10766521_F01,Nature Computational Science,10.1038/s43588-023-00424-3,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766521/figure/Fig1/,本轮新增,真实结构经学习到矩阵，下方说明变换对称性
+NCS_PMC10766521_F02,Nature Computational Science,10.1038/s43588-023-00424-3,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766521/figure/Fig2/,本轮新增,主干显示层序，侧列放大边和顶点更新
+NCS_PMC10766522_F01,Nature Computational Science,10.1038/s43588-022-00231-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766522/figure/Fig1/,本轮新增,符号映射示例与逻辑判断分列
+NCS_PMC10766522_F02,Nature Computational Science,10.1038/s43588-022-00231-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766522/figure/Fig2/,本轮新增,两种误差各占一图，方法颜色贯穿
+NCS_PMC10766522_F03,Nature Computational Science,10.1038/s43588-022-00231-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766522/figure/Fig3/,本轮新增,抽样条件示意与恢复率散点分别呈现
+NCS_PMC10766522_F04,Nature Computational Science,10.1038/s43588-022-00231-2,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766522/figure/Fig4/,本轮新增,用示意定位样本区段，下面表示覆盖范围
+NCS_PMC10766524_F01,Nature Computational Science,10.1038/s43588-023-00529-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766524/figure/Fig1/,本轮新增,两个输入和共享表示衔接主辅任务
+NCS_PMC10766524_F02,Nature Computational Science,10.1038/s43588-023-00529-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766524/figure/Fig2/,本轮新增,相似度分箱分别对应误差和样本构成
+NCS_PMC10766524_F03,Nature Computational Science,10.1038/s43588-023-00529-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766524/figure/Fig3/,本轮新增,数据集为行，指标为列，共同扫训练数量
+NCS_PMC10766524_F04,Nature Computational Science,10.1038/s43588-023-00529-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766524/figure/Fig4/,本轮新增,分子局部与关系图用颜色位置回指
+NCS_PMC10766524_F05,Nature Computational Science,10.1038/s43588-023-00529-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766524/figure/Fig5/,本轮新增,叠合构象和二维分子共享归因位置
+NCS_PMC10766525_F01,Nature Computational Science,10.1038/s43588-023-00527-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766525/figure/Fig1/,本轮新增,回答例子邻接按模型分组的百分比堆叠
+NCS_PMC10766525_F02,Nature Computational Science,10.1038/s43588-023-00527-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766525/figure/Fig2/,本轮新增,沿用答案颜色，把问法作为比较条件
+NCS_PMC10766526_F01,Nature Computational Science,10.1038/s43588-023-00453-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766526/figure/Fig1/,本轮新增,嵌入投影与两组维度雷达图分离
+NCS_PMC10766526_F02,Nature Computational Science,10.1038/s43588-023-00453-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766526/figure/Fig2/,本轮新增,相似和疏远配对各用双列连线
+NCS_PMC10766526_F03,Nature Computational Science,10.1038/s43588-023-00453-y,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766526/figure/Fig3/,本轮新增,每簇独占圆环，以标签交代内部构成
+NCS_PMC10766526_F04,Nature Computational Science,10.1038/s43588-023-00453-y,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766526/figure/Fig4/,本轮新增,维度汇总、相关阵列与关联峰图分层
+NCS_PMC10766531_F01,Nature Computational Science,10.1038/s43588-023-00568-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766531/figure/Fig1/,本轮新增,训练与采样示意接像素级前后对照
+NCS_PMC10766531_F02,Nature Computational Science,10.1038/s43588-023-00568-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766531/figure/Fig2/,本轮新增,原始、处理和放大区域对应强度剖线
+NCS_PMC10766531_F03,Nature Computational Science,10.1038/s43588-023-00568-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766531/figure/Fig3/,本轮新增,实测视野用相同窗口比对细丝和截线
+NCS_PMC10766531_F04,Nature Computational Science,10.1038/s43588-023-00568-2,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766531/figure/Fig4/,本轮新增,仿真噪声序列配局部、轨迹和定量
+NCS_PMC10766531_F05,Nature Computational Science,10.1038/s43588-023-00568-2,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766531/figure/Fig5/,本轮新增,容积渲染、局部放大和活动热图对应
+NCS_PMC10766539_F01,Nature Computational Science,10.1038/s43588-021-00119-7,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766539/figure/Fig1/,本轮新增,小网络逐步说明运算，再拆分两阶段选择
+NCS_PMC10766539_F02,Nature Computational Science,10.1038/s43588-021-00119-7,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766539/figure/Fig2/,本轮新增,按网络和切片方案对比成本分布
+NCS_PMC10766539_F03,Nature Computational Science,10.1038/s43588-021-00119-7,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766539/figure/Fig3/,本轮新增,用对数运算量和换算时间轴标出外推
+NCS_PMC10766539_F04,Nature Computational Science,10.1038/s43588-021-00119-7,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766539/figure/Fig4/,本轮新增,拓扑相似图并排，边色区分同构类别
+NCS_PMC10766539_F05,Nature Computational Science,10.1038/s43588-021-00119-7,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766539/figure/Fig5/,本轮新增,矩阵按通道条件成对，比较数值与符号
+NCS_PMC10766541_F01,Nature Computational Science,10.1038/s43588-022-00347-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766541/figure/Fig1/,本轮新增,晶格单元与对应真实原子分布上下配对
+NCS_PMC10766541_F02,Nature Computational Science,10.1038/s43588-022-00347-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766541/figure/Fig2/,本轮新增,由一个到三个方向逐步构造几何边界
+NCS_PMC10766542_F01,Nature Computational Science,10.1038/s43588-022-00250-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766542/figure/Fig1/,本轮新增,模型矩阵与实现差别接速度、重建及误差
+NCS_PMC10766542_F02,Nature Computational Science,10.1038/s43588-022-00250-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766542/figure/Fig2/,本轮新增,特征消减示意连接多个认知终点的预测曲线
+NCS_PMC10766545_F01,Nature Computational Science,10.1038/s43588-023-00437-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766545/figure/Fig1/,本轮新增,由训练材料到图表示再到外部验证集
+NCS_PMC10766545_F02,Nature Computational Science,10.1038/s43588-023-00437-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766545/figure/Fig2/,本轮新增,三步只追踪同一物理样本的表示转换
+NCS_PMC10766545_F03,Nature Computational Science,10.1038/s43588-023-00437-y,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766545/figure/Fig3/,本轮新增,类别图例配样本数、分布和分组误差
+NCS_PMC10766545_F04,Nature Computational Science,10.1038/s43588-023-00437-y,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766545/figure/Fig4/,本轮新增,化学族图标对应对角散点及边缘分布
+NCS_PMC10766547_F01,Nature Computational Science,10.1038/s43588-022-00247-8,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766547/figure/Fig1/,本轮新增,从数据收集和批效应示意转到真实分布
+NCS_PMC10766547_F02,Nature Computational Science,10.1038/s43588-022-00247-8,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766547/figure/Fig2/,本轮新增,多研究网络汇聚，权重方案用热图对比
+NCS_PMC10766547_F03,Nature Computational Science,10.1038/s43588-022-00247-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766547/figure/Fig3/,本轮新增,上部解释算法，下部用分布拆解差异
+NCS_PMC10766547_F04,Nature Computational Science,10.1038/s43588-022-00247-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766547/figure/Fig4/,本轮新增,网络模块和队列比较接判别力与候选排行
+NCS_PMC10766547_F05,Nature Computational Science,10.1038/s43588-022-00247-8,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766547/figure/Fig5/,本轮新增,共享特征条带接疾病交集及关系网络
+NCS_PMC10766548_F01,Nature Computational Science,10.1038/s43588-023-00406-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766548/figure/Fig1/,本轮新增,嵌套采样与不确定性回路接两方法分布
+NCS_PMC10766548_F02,Nature Computational Science,10.1038/s43588-023-00406-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766548/figure/Fig2/,本轮新增,各采样条件投到同一灰底构象空间
+NCS_PMC10766548_F03,Nature Computational Science,10.1038/s43588-023-00406-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766548/figure/Fig3/,本轮新增,相同网格比较键长分布并圈出对应原子
+NCS_PMC10766548_F04,Nature Computational Science,10.1038/s43588-023-00406-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766548/figure/Fig4/,本轮新增,分子几何对应不确定性空间图和直方图
+NCS_PMC10766550_F01,Nature Computational Science,10.1038/s43588-022-00332-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766550/figure/Fig1/,本轮新增,真实果实与模拟形貌同列按收缩程度排列
+NCS_PMC10766550_F02,Nature Computational Science,10.1038/s43588-022-00332-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766550/figure/Fig2/,本轮新增,理论连续线与数值离散点共轴
+NCS_PMC10766550_F03,Nature Computational Science,10.1038/s43588-022-00332-y,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766550/figure/Fig3/,本轮新增,分支图的代表状态直接嵌入对应位置
+NCS_PMC10766550_F04,Nature Computational Science,10.1038/s43588-022-00332-y,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766550/figure/Fig4/,本轮新增,对应收缩状态上下比较实物和模拟
+NCS_PMC10766550_F05,Nature Computational Science,10.1038/s43588-022-00332-y,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766550/figure/Fig5/,本轮新增,多种物体反复沿一致的抓取前后方向读
+NCS_PMC10766556_F01,Nature Computational Science,10.1038/s43588-022-00382-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766556/figure/Fig1/,本轮新增,测量几何和处理链对应逐步改善的能带图
+NCS_PMC10766556_F02,Nature Computational Science,10.1038/s43588-022-00382-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766556/figure/Fig2/,本轮新增,截面、三维色面和各带局部图相互定位
+NCS_PMC10766556_F03,Nature Computational Science,10.1038/s43588-022-00382-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766556/figure/Fig3/,本轮新增,简化基底、系数分解与重建残差逐级比较
+NCS_PMC10766556_F04,Nature Computational Science,10.1038/s43588-022-00382-2,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766556/figure/Fig4/,本轮新增,基准性能分线图和分组柱图双重呈现
+NCS_PMC10766556_F05,Nature Computational Science,10.1038/s43588-022-00382-2,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766556/figure/Fig5/,本轮新增,圈选能带位置，再对比局部拟合和差图
+NCS_PMC10766556_F06,Nature Computational Science,10.1038/s43588-022-00382-2,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766556/figure/Fig6/,本轮新增,不同材料各自展示原始与重建切面
+NCS_PMC10766559_F01,Nature Computational Science,10.1038/s43588-023-00410-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766559/figure/Fig1/,本轮新增,模型反馈与相区波形接分布曲线
+NCS_PMC10766559_F02,Nature Computational Science,10.1038/s43588-023-00410-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766559/figure/Fig2/,本轮新增,实测及模拟时间序列与谱峰和事件分布联读
+NCS_PMC10766559_F03,Nature Computational Science,10.1038/s43588-023-00410-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766559/figure/Fig3/,本轮新增,用时间窗示意定义事件，再显示统计尾部
+NCS_PMC10766559_F04,Nature Computational Science,10.1038/s43588-023-00410-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766559/figure/Fig4/,本轮新增,连续非空时间格解释雪崩大小与持续时间
+NCS_PMC10766560_F01,Nature Computational Science,10.1038/s43588-022-00395-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766560/figure/Fig1/,本轮新增,空间颗粒、倒空间状态和网络关系逐级转换
+NCS_PMC10766560_F02,Nature Computational Science,10.1038/s43588-022-00395-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766560/figure/Fig2/,本轮新增,相同迭代次数下上下对应两空间变化
+NCS_PMC10766560_F03,Nature Computational Science,10.1038/s43588-022-00395-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766560/figure/Fig3/,本轮新增,三材料相各自占列，对照度分布和颗粒图
+NCS_PMC10766560_F04,Nature Computational Science,10.1038/s43588-022-00395-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766560/figure/Fig4/,本轮新增,不同演化方向分别配空间图和状态轨迹
+NCS_PMC10766560_F05,Nature Computational Science,10.1038/s43588-022-00395-x,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766560/figure/Fig5/,本轮新增,三种偏好各占列，同列给两种度分布
+NCS_PMC10766560_F06,Nature Computational Science,10.1038/s43588-022-00395-x,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766560/figure/Fig6/,本轮新增,相图标出各路径，邻图表示演化轨迹
+NCS_PMC10766562_F01,Nature Computational Science,10.1038/s43588-022-00299-w,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766562/figure/Fig1/,本轮新增,每簇一格呈现观测、非线性拟合与线性参照
+NCS_PMC10766562_F02,Nature Computational Science,10.1038/s43588-022-00299-w,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766562/figure/Fig2/,本轮新增,多队列误差分布配个体轨迹和群组带
+NCS_PMC10766562_F03,Nature Computational Science,10.1038/s43588-022-00299-w,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766562/figure/Fig3/,本轮新增,训练比例与可用年限分别比较误差分布
+NCS_PMC10766562_F04,Nature Computational Science,10.1038/s43588-022-00299-w,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766562/figure/Fig4/,本轮新增,跨队列着色轨迹，下方给转移后的误差
+NCS_PMC10766562_F05,Nature Computational Science,10.1038/s43588-022-00299-w,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766562/figure/Fig5/,本轮新增,轨迹亚组逐列对应生存曲线和风险表
+NCS_PMC10766562_F06,Nature Computational Science,10.1038/s43588-022-00299-w,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766562/figure/Fig6/,本轮新增,多个次要终点沿相同病程轴比较
+NCS_PMC10766563_F01,Nature Computational Science,10.1038/s43588-023-00487-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766563/figure/Fig1/,本轮新增,单细胞轨迹、混合样本和滑窗解卷积对应
+NCS_PMC10766563_F02,Nature Computational Science,10.1038/s43588-023-00487-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766563/figure/Fig2/,本轮新增,四种真实分布上方示意，下方逐方法验证
+NCS_PMC10766563_F03,Nature Computational Science,10.1038/s43588-023-00487-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766563/figure/Fig3/,本轮新增,样本来源和测量途径接一致性与组织轨迹
+NCS_PMC10766563_F05,Nature Computational Science,10.1038/s43588-023-00487-2,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766563/figure/Fig5/,本轮新增,细胞状态投影与分组生存曲线、反应比较对应
+NCS_PMC10766563_F06,Nature Computational Science,10.1038/s43588-023-00487-2,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766563/figure/Fig6/,本轮新增,轨迹分段示意接分段效应及具体关联图
+NCS_PMC10766564_F01,Nature Computational Science,10.1038/s43588-022-00199-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766564/figure/Fig1/,本轮新增,同一网络用多个空间布局表达不同关系
+NCS_PMC10766564_F02,Nature Computational Science,10.1038/s43588-022-00199-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766564/figure/Fig2/,本轮新增,网络全景、簇局部与交互式视角并存
+NCS_PMC10766565_F01,Nature Computational Science,10.1038/s43588-022-00389-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766565/figure/Fig1/,本轮新增,两端构型置于距离自由能曲线正上方
+NCS_PMC10766565_F02,Nature Computational Science,10.1038/s43588-022-00389-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766565/figure/Fig2/,本轮新增,反应坐标改变时分面显示势能曲线
+NCS_PMC10766565_F03,Nature Computational Science,10.1038/s43588-022-00389-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766565/figure/Fig3/,本轮新增,网格排名与体积收敛分别画
+NCS_PMC10766565_F04,Nature Computational Science,10.1038/s43588-022-00389-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766565/figure/Fig4/,本轮新增,热量脉冲与积分后拟合曲线并排
+NCS_PMC10766565_F05,Nature Computational Science,10.1038/s43588-022-00389-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10766565/figure/Fig5/,本轮新增,两种连续坐标的能量曲线各自标轴
+NCS_PMC10768635_F01,Nature Computational Science,10.1038/s43588-022-00352-8,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768635/figure/Fig1/,本轮新增,数据补全流程连接轨迹推断及路径输出
+NCS_PMC10768635_F02,Nature Computational Science,10.1038/s43588-022-00352-8,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768635/figure/Fig2/,本轮新增,对比人为缺失程度下多种补全方法
+NCS_PMC10768635_F03,Nature Computational Science,10.1038/s43588-022-00352-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768635/figure/Fig3/,本轮新增,箱线及投影按方法对齐，再查预测一致性
+NCS_PMC10768635_F04,Nature Computational Science,10.1038/s43588-022-00352-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768635/figure/Fig4/,本轮新增,同一投影按细胞类型与药物双重着色
+NCS_PMC10768635_F05,Nature Computational Science,10.1038/s43588-022-00352-8,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768635/figure/Fig5/,本轮新增,聚类结构接上下调路径的两套热图
+NCS_PMC10768635_F06,Nature Computational Science,10.1038/s43588-022-00352-8,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768635/figure/Fig6/,本轮新增,不同补全状态各用轨迹图对照路径热图
+NCS_PMC10768636_F01,Nature Computational Science,10.1038/s43588-023-00465-8,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768636/figure/Fig1/,本轮新增,以软件层、代码用例和网络产物分区
+NCS_PMC10768636_F02,Nature Computational Science,10.1038/s43588-023-00465-8,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768636/figure/Fig2/,本轮新增,六格按读入与随机游走等开销分任务
+NCS_PMC10768636_F03,Nature Computational Science,10.1038/s43588-023-00465-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768636/figure/Fig3/,本轮新增,同一节点逐步抽样，下面核对准确率和耗时
+NCS_PMC10768636_F04,Nature Computational Science,10.1038/s43588-023-00465-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768636/figure/Fig4/,本轮新增,方法水平条逐任务并排，保留不确定性
+NCS_PMC10768636_F05,Nature Computational Science,10.1038/s43588-023-00465-8,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768636/figure/Fig5/,本轮新增,性能与资源图并列，同时标方法适用区
+NCS_PMC10768637_F01,Nature Computational Science,10.1038/s43588-023-00544-w,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768637/figure/Fig1/,本轮新增,数据处理、建模与解释三层接同一输入
+NCS_PMC10768637_F02,Nature Computational Science,10.1038/s43588-023-00544-w,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768637/figure/Fig2/,本轮新增,任务示意、特征标志和独立评价分层
+NCS_PMC10768638_F01,Nature Computational Science,10.1038/s43588-023-00526-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768638/figure/Fig1/,本轮新增,仪器全景配谱图验证与图任务例子
+NCS_PMC10768638_F02,Nature Computational Science,10.1038/s43588-023-00526-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768638/figure/Fig2/,本轮新增,结构对照与优化输出分案例展示
+NCS_PMC10768639_F01,Nature Computational Science,10.1038/s43588-023-00439-w,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768639/figure/Fig1/,本轮新增,将感知更新和动作选择拆成双通路
+NCS_PMC10768639_F02,Nature Computational Science,10.1038/s43588-023-00439-w,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768639/figure/Fig2/,本轮新增,两动作颜色贯穿实验条件、轨迹和相区
+NCS_PMC10768639_F03,Nature Computational Science,10.1038/s43588-023-00439-w,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768639/figure/Fig3/,本轮新增,两个奖励条件对齐决策相图及典型点
+NCS_PMC10768639_F04,Nature Computational Science,10.1038/s43588-023-00439-w,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768639/figure/Fig4/,本轮新增,显式分开行动者与观察者的推断图
+NCS_PMC10768639_F05,Nature Computational Science,10.1038/s43588-023-00439-w,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768639/figure/Fig5/,本轮新增,行为、奖励和隐状态按同一试次轴排列
+NCS_PMC10768639_F06,Nature Computational Science,10.1038/s43588-023-00439-w,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768639/figure/Fig6/,本轮新增,选择散点与下方内部量时间演化对照
+NCS_PMC10768640_F01,Nature Computational Science,10.1038/s43588-022-00370-6,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768640/figure/Fig1/,本轮新增,输入输出模式与矩阵分块相互对应
+NCS_PMC10768640_F02,Nature Computational Science,10.1038/s43588-022-00370-6,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768640/figure/Fig2/,本轮新增,物理计算域邻接时间、内存和分项开销
+NCS_PMC10768640_F03,Nature Computational Science,10.1038/s43588-022-00370-6,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768640/figure/Fig3/,本轮新增,散射几何接平均前后的相关图
+NCS_PMC10768640_F04,Nature Computational Science,10.1038/s43588-022-00370-6,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768640/figure/Fig4/,本轮新增,几何截面接多算法时间和内存双基准
+NCS_PMC10768640_F05,Nature Computational Science,10.1038/s43588-022-00370-6,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10768640/figure/Fig5/,本轮新增,光场截面与角分辨曲线逐种透镜对应
+NCS_PMC10808076_F01,Nature Computational Science,10.1038/s43588-023-00581-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10808076/figure/Fig1/,本轮新增,物理变量、降维与闭合模型用连线映射
+NCS_PMC10808076_F02,Nature Computational Science,10.1038/s43588-023-00581-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10808076/figure/Fig2/,本轮新增,构象实例连到轨迹统计与预测分布
+NCS_PMC10808076_F03,Nature Computational Science,10.1038/s43588-023-00581-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10808076/figure/Fig3/,本轮新增,形变方向用局部箭头对应定量散点
+NCS_PMC10808076_F04,Nature Computational Science,10.1038/s43588-023-00581-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10808076/figure/Fig4/,本轮新增,相同投影列出二维等高、三维地形和轨迹
+NCS_PMC10808076_F05,Nature Computational Science,10.1038/s43588-023-00581-5,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10808076/figure/Fig5/,本轮新增,势阱示意接有无控制的轨迹族
+NCS_PMC10808076_F06,Nature Computational Science,10.1038/s43588-023-00581-5,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10808076/figure/Fig6/,本轮新增,装置、采样图、形状空间与预测时间分布
+NCS_PMC10899113_F01,Nature Computational Science,10.1038/s43588-024-00595-7,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10899113/figure/Fig1/,本轮新增,实验概览与软件数据流、输出表分区
+NCS_PMC10899113_F02,Nature Computational Science,10.1038/s43588-024-00595-7,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10899113/figure/Fig2/,本轮新增,用流程定义数据产生，图下比较模拟与实测
+NCS_PMC10899113_F03,Nature Computational Science,10.1038/s43588-024-00595-7,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10899113/figure/Fig3/,本轮新增,性能箱线旁并列决策树说明选择条件
+NCS_PMC10899113_F05,Nature Computational Science,10.1038/s43588-024-00595-7,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10899113/figure/Fig5/,本轮新增,技术重复设计对应散点、共有集合和组成
+NCS_PMC10899113_F06,Nature Computational Science,10.1038/s43588-024-00595-7,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10899113/figure/Fig6/,本轮新增,记录过滤前后表格变化，再给阈值扫描
+NCS_PMC10965440_F01,Nature Computational Science,10.1038/s43588-024-00602-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965440/figure/Fig1/,本轮新增,候选生成和筛选分区，区别计算与实验环节
+NCS_PMC10965440_F02,Nature Computational Science,10.1038/s43588-024-00602-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965440/figure/Fig2/,本轮新增,数据预处理和两类网络以独立行展开
+NCS_PMC10965440_F03,Nature Computational Science,10.1038/s43588-024-00602-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965440/figure/Fig3/,本轮新增,表示转换用中间实物表征连接模型与输出
+NCS_PMC10965440_F04,Nature Computational Science,10.1038/s43588-024-00602-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965440/figure/Fig4/,本轮新增,上排阐明多个目标，下排显示对应模型模块
+NCS_PMC10965440_F05,Nature Computational Science,10.1038/s43588-024-00602-x,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965440/figure/Fig5/,本轮新增,分开优化回路和最后的符号解码
+NCS_PMC10965440_F06,Nature Computational Science,10.1038/s43588-024-00602-x,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965440/figure/Fig6/,本轮新增,以同一宿主为中心对照已知与新候选
+NCS_PMC10965443_F01,Nature Computational Science,10.1038/s43588-024-00597-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965443/figure/Fig1/,本轮新增,输入关系、细胞数据汇合，右侧并列基准表
+NCS_PMC10965443_F02,Nature Computational Science,10.1038/s43588-024-00597-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965443/figure/Fig2/,本轮新增,扰动结果在密度、散点和排序图间重复对照
+NCS_PMC10965443_F03,Nature Computational Science,10.1038/s43588-024-00597-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965443/figure/Fig3/,本轮新增,各区域的表达投影与关系网络投影区分
+NCS_PMC10965443_F04,Nature Computational Science,10.1038/s43588-024-00597-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965443/figure/Fig4/,本轮新增,不同关系逐格比较，旁边显示全局排名
+NCS_PMC10965443_F05,Nature Computational Science,10.1038/s43588-024-00597-5,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965443/figure/Fig5/,本轮新增,以节点和边标出关系变化的组织结构
+NCS_PMC10965443_F06,Nature Computational Science,10.1038/s43588-024-00597-5,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10965443/figure/Fig6/,本轮新增,解剖位置图引导组间对比和生存分布
+NCS_PMC11052725_F01,Nature Computational Science,10.1038/s43588-024-00620-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11052725/figure/Fig1/,本轮新增,模型能力缩略图配形态示例和计算时间
+NCS_PMC11052725_F02,Nature Computational Science,10.1038/s43588-024-00620-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11052725/figure/Fig2/,本轮新增,二维网格分步标边界，底部回到三维实像
+NCS_PMC11052725_F03,Nature Computational Science,10.1038/s43588-024-00620-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11052725/figure/Fig3/,本轮新增,模型前后形态与参数空间并排
+NCS_PMC11052725_F04,Nature Computational Science,10.1038/s43588-024-00620-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11052725/figure/Fig4/,本轮新增,局部细胞几何配组织层数与参数分布
+NCS_PMC11136649_F01,Nature Computational Science,10.1038/s43588-024-00630-7,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11136649/figure/Fig1/,本轮新增,符号重排示意连接相似性随代数曲线
+NCS_PMC11136649_F02,Nature Computational Science,10.1038/s43588-024-00630-7,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11136649/figure/Fig2/,本轮新增,逐位置轨迹接整体相似度及三角热图
+NCS_PMC11136649_F03,Nature Computational Science,10.1038/s43588-024-00630-7,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11136649/figure/Fig3/,本轮新增,两阵列各自报告准确率和与原点差值
+NCS_PMC11136649_F04,Nature Computational Science,10.1038/s43588-024-00630-7,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11136649/figure/Fig4/,本轮新增,用线型区分数据库，以颜色区分代数
+NCS_PMC11136668_F01,Nature Computational Science,10.1038/s43588-024-00627-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11136668/figure/Fig1/,本轮新增,空间结构示例配两支数据生成流程
+NCS_PMC11136668_F02,Nature Computational Science,10.1038/s43588-024-00627-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11136668/figure/Fig2/,本轮新增,统计雷达与散点之外圈出局部结构实例
+NCS_PMC11136668_F03,Nature Computational Science,10.1038/s43588-024-00627-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11136668/figure/Fig3/,本轮新增,成组结构快照说明空间状态差别
+NCS_PMC11136668_F04,Nature Computational Science,10.1038/s43588-024-00627-2,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11136668/figure/Fig4/,本轮新增,以同一标识连接两种文件的属性层级
+NCS_PMC11136668_F05,Nature Computational Science,10.1038/s43588-024-00627-2,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11136668/figure/Fig5/,本轮新增,预测对实值散点配分布和空间解释
+NCS_PMC11208133_F01,Nature Computational Science,10.1038/s43588-024-00646-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11208133/figure/Fig1/,本轮新增,同一小图追踪节点和边的表示转换
+NCS_PMC11208133_F02,Nature Computational Science,10.1038/s43588-024-00646-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11208133/figure/Fig2/,本轮新增,共同纵轴分别比较时间与峰值内存
+NCS_PMC11288886_F02,Nature Computational Science,10.1038/s43588-024-00662-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11288886/figure/Fig2/,本轮新增,共享特征金字塔分流到不同预测头
+NCS_PMC11288886_F03,Nature Computational Science,10.1038/s43588-024-00662-z,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11288886/figure/Fig3/,本轮新增,域内各任务按训练数据比例比较
+NCS_PMC11288886_F04,Nature Computational Science,10.1038/s43588-024-00662-z,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11288886/figure/Fig4/,本轮新增,域外任务与调参策略交叉分面
+NCS_PMC11422170_F01,Nature Computational Science,10.1038/s43588-024-00685-6,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422170/figure/Fig1/,本轮新增,实验选项与实际屏幕画面接行为统计
+NCS_PMC11422170_F02,Nature Computational Science,10.1038/s43588-024-00685-6,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422170/figure/Fig2/,本轮新增,动机示意对应成本和不平等的二维效用图
+NCS_PMC11422170_F03,Nature Computational Science,10.1038/s43588-024-00685-6,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422170/figure/Fig3/,本轮新增,模型恢复矩阵与各候选模型的预测曲线分组
+NCS_PMC11422170_F04,Nature Computational Science,10.1038/s43588-024-00685-6,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422170/figure/Fig4/,本轮新增,行为类型分列展示动机权重与观测结果
+NCS_PMC11422170_F05,Nature Computational Science,10.1038/s43588-024-00685-6,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422170/figure/Fig5/,本轮新增,新实验用相同编码对照行为实测和模型热图
+NCS_PMC11422170_F06,Nature Computational Science,10.1038/s43588-024-00685-6,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422170/figure/Fig6/,本轮新增,各行为类型的预测与实测逐列并排
+NCS_PMC11499279_F01,Nature Computational Science,10.1038/s43588-022-00265-6,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11499279/figure/Fig1/,本轮新增,计算流程接邻域和矩阵局部性解释
+NCS_PMC11499279_F02,Nature Computational Science,10.1038/s43588-022-00265-6,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11499279/figure/Fig2/,本轮新增,邻域几何与局部坐标对应消息传递层
+NCS_PMC11499279_F03,Nature Computational Science,10.1038/s43588-022-00265-6,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11499279/figure/Fig3/,本轮新增,误差矩阵接分布、能态曲线与参照线
+NCS_PMC11499279_F04,Nature Computational Science,10.1038/s43588-022-00265-6,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11499279/figure/Fig4/,本轮新增,材料晶格与能带、误差分块并列
+NCS_PMC11499279_F05,Nature Computational Science,10.1038/s43588-022-00265-6,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11499279/figure/Fig5/,本轮新增,片层弯曲前后结构对应能带外推结果
+NCS_PMC11578886_F01,Nature Computational Science,10.1038/s43588-024-00714-4,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11578886/figure/Fig1/,本轮新增,CPU与GPU职责按阶段画出，批处理单独标记
+NCS_PMC11578886_F02,Nature Computational Science,10.1038/s43588-024-00714-4,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11578886/figure/Fig2/,本轮新增,置信度分布与模型排名、统计分开
+NCS_PMC11659159_F01,Nature Computational Science,10.1038/s43588-024-00737-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11659159/figure/Fig1/,本轮新增,去噪状态序列在上，图表征和网络模块在下
+NCS_PMC11659159_F02,Nature Computational Science,10.1038/s43588-024-00737-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11659159/figure/Fig2/,本轮新增,两测试集分别并列分布、结构样例及排名
+NCS_PMC11774750_F01,Nature Computational Science,10.1038/s43588-024-00741-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774750/figure/Fig1/,本轮新增,用方向相反的区间区分群内外效应
+NCS_PMC11774750_F02,Nature Computational Science,10.1038/s43588-024-00741-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774750/figure/Fig2/,本轮新增,按模型家族分组的配对区间图
+NCS_PMC11774750_F03,Nature Computational Science,10.1038/s43588-024-00741-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774750/figure/Fig3/,本轮新增,不同微调组共享胜算比基线与颜色
+NCS_PMC11774754_F02,Nature Computational Science,10.1038/s43588-024-00744-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774754/figure/Fig2/,本轮新增,器件回线、随机波动与条件分布分开
+NCS_PMC11774754_F03,Nature Computational Science,10.1038/s43588-024-00744-y,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774754/figure/Fig3/,本轮新增,阵列读数汇成概率权重，再回接学习回路
+NCS_PMC11774754_F04,Nature Computational Science,10.1038/s43588-024-00744-y,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774754/figure/Fig4/,本轮新增,硬件装置接学习曲线与倾倒任务快照
+NCS_PMC11774763_F01,Nature Computational Science,10.1038/s43588-024-00735-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774763/figure/Fig1/,本轮新增,节点重连过程用变色边标出改变位置
+NCS_PMC11774763_F02,Nature Computational Science,10.1038/s43588-024-00735-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774763/figure/Fig2/,本轮新增,经验值与随机值配身份线和累积分布
+NCS_PMC11774763_F03,Nature Computational Science,10.1038/s43588-024-00735-z,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774763/figure/Fig3/,本轮新增,二维网络形态散点搭配抽样量敏感性
+NCS_PMC11774763_F04,Nature Computational Science,10.1038/s43588-024-00735-z,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774763/figure/Fig4/,本轮新增,系数曲线突出特定度数，旁示关键节点
+NCS_PMC11774763_F05,Nature Computational Science,10.1038/s43588-024-00735-z,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774763/figure/Fig5/,本轮新增,四种网络按列对齐接线图和入出度检验
+NCS_PMC11774763_F06,Nature Computational Science,10.1038/s43588-024-00735-z,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11774763/figure/Fig6/,本轮新增,形态散点旁直接配网络缩图
+NCS_PMC11860218_F01,Nature Computational Science,10.1038/s43588-024-00752-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11860218/figure/Fig1/,本轮新增,能垒示意接多材料晶态与无定形对照
+NCS_PMC11860218_F02,Nature Computational Science,10.1038/s43588-024-00752-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11860218/figure/Fig2/,本轮新增,按材料比较单一比值，用柱高表达
+NCS_PMC12021652_F01,Nature Computational Science,10.1038/s43588-025-00786-w,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12021652/figure/Fig1/,本轮新增,植物实例、材料双层和仿生形态互相定位
+NCS_PMC12021652_F02,Nature Computational Science,10.1038/s43588-025-00786-w,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12021652/figure/Fig2/,本轮新增,实测点、模拟点和理论线共轴配形态照片
+NCS_PMC12021652_F03,Nature Computational Science,10.1038/s43588-025-00786-w,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12021652/figure/Fig3/,本轮新增,取向相图用符号区分形态，旁列实例
+NCS_PMC12021652_F04,Nature Computational Science,10.1038/s43588-025-00786-w,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12021652/figure/Fig4/,本轮新增,刺激顺序和形变照片按列呼应
+NCS_PMC12021652_F05,Nature Computational Science,10.1038/s43588-025-00786-w,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12021652/figure/Fig5/,本轮新增,液滴运移各阶段在连续实物照片中定位
+NCS_PMC12021657_F01,Nature Computational Science,10.1038/s43588-025-00777-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12021657/figure/Fig1/,本轮新增,将样本评估回路连接候选筛选和实验验证
+NCS_PMC12021657_F02,Nature Computational Science,10.1038/s43588-025-00777-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12021657/figure/Fig2/,本轮新增,先说明置信区域，再给阈值和训练规模趋势
+NCS_PMC12021657_F03,Nature Computational Science,10.1038/s43588-025-00777-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12021657/figure/Fig3/,本轮新增,筛选收益、评估比例和嵌入分开展示
+NCS_PMC12021657_F04,Nature Computational Science,10.1038/s43588-025-00777-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12021657/figure/Fig4/,本轮新增,总体分布上标筛选区间，下方对照构型
+NCS_PMC12021657_F05,Nature Computational Science,10.1038/s43588-025-00777-x,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12021657/figure/Fig5/,本轮新增,多靶点评分用联合分布与边缘密度
+NCS_PMC12119344_F03,Nature Computational Science,10.1038/s43588-025-00796-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12119344/figure/Fig3/,本轮新增,刺激前后轨迹、响应边界和状态热图配对
+NCS_PMC12119344_F04,Nature Computational Science,10.1038/s43588-025-00796-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12119344/figure/Fig4/,本轮新增,模型尺度为列，条件为行，保留同步时间轴
+NCS_PMC12119344_F05,Nature Computational Science,10.1038/s43588-025-00796-8,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12119344/figure/Fig5/,本轮新增,实测和模拟的脑连接分别与结构相关
+NCS_PMC12457188_F02,Nature Computational Science,10.1038/s43588-025-00854-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12457188/figure/Fig2/,本轮新增,滑窗矩阵逐步对应硬件操作和分时波形
+NCS_PMC12457188_F03,Nature Computational Science,10.1038/s43588-025-00854-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12457188/figure/Fig3/,本轮新增,多阵列联接图配芯片局部及布线放大
+NCS_PMC12457188_F04,Nature Computational Science,10.1038/s43588-025-00854-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12457188/figure/Fig4/,本轮新增,权重迁移、线性与非线性适配分支接损失曲线
+NCS_PMC12457188_F05,Nature Computational Science,10.1038/s43588-025-00854-1,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12457188/figure/Fig5/,本轮新增,仿真一致性散点配延迟、能耗及占比
+NCS_PMC12513823_F01,Nature Computational Science,10.1038/s43588-025-00836-3,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12513823/figure/Fig1/,本轮新增,研究生命周期环形分区，外侧配真实任务样例
+NCS_PMC12513823_F02,Nature Computational Science,10.1038/s43588-025-00836-3,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12513823/figure/Fig2/,本轮新增,环上扇段表示任务占比，标明类别和数值
+NCS_PMC12513823_F03,Nature Computational Science,10.1038/s43588-025-00836-3,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12513823/figure/Fig3/,本轮新增,平均提升用区间表示，任务覆盖用雷达表示
+NCS_PMC12513823_F04,Nature Computational Science,10.1038/s43588-025-00836-3,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12513823/figure/Fig4/,本轮新增,四种消融各画前后连线并直接标记任务
+NCS_PMC12513823_F05,Nature Computational Science,10.1038/s43588-025-00836-3,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12513823/figure/Fig5/,本轮新增,按正确性比较检索命中，不同模型颜色固定
+NCS_PMC12855006_F01,Nature Computational Science,10.1038/s43588-025-00916-4,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12855006/figure/Fig1/,本轮新增,跨组学软件用红线贯穿处理与下游评价
+NCS_PMC12855006_F02,Nature Computational Science,10.1038/s43588-025-00916-4,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12855006/figure/Fig2/,本轮新增,架构示意旁按超参数范围排列性能条带
+NCS_PMC12855006_F03,Nature Computational Science,10.1038/s43588-025-00916-4,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12855006/figure/Fig3/,本轮新增,重建与嵌入质量各用跨配置箱线
+NCS_PMC12855006_F04,Nature Computational Science,10.1038/s43588-025-00916-4,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12855006/figure/Fig4/,本轮新增,解码结构对应按知识类别组织的分布和热图
+NCS_PMC12855006_F05,Nature Computational Science,10.1038/s43588-025-00916-4,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12855006/figure/Fig5/,本轮新增,两个跨模态任务分别交代输入输出及评估
+NCS_PMC13021509_F01,Nature Computational Science,10.1038/s43588-026-00953-7,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13021509/figure/Fig1/,本轮新增,总体Dice分布旁展示刻意选取的差例
+NCS_PMC13021509_F02,Nature Computational Science,10.1038/s43588-026-00953-7,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13021509/figure/Fig2/,本轮新增,多样本最差分割逐列保留原始图
+NCS_PMC13215881_F01,Nature Computational Science,10.1038/s43588-026-00972-4,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13215881/figure/Fig1/,本轮新增,从预训练迁移流程接数据组成与规模规律
+NCS_PMC13215881_F02,Nature Computational Science,10.1038/s43588-026-00972-4,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13215881/figure/Fig2/,本轮新增,将嵌入扰动、方法组合和测量指标对齐
+NCS_PMC13215881_F03,Nature Computational Science,10.1038/s43588-026-00972-4,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13215881/figure/Fig3/,本轮新增,同一细胞投影换标签，下面按数据集对比
+NCS_PMC13215881_F04,Nature Computational Science,10.1038/s43588-026-00972-4,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13215881/figure/Fig4/,本轮新增,量化参考与基线并列，另给显存和时间
+NCS_PMC13216063_F01,Nature Computational Science,10.1038/s43588-026-00956-4,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13216063/figure/Fig1/,本轮新增,从概念形成动机到任务，再说明网络模块
+NCS_PMC13216063_F02,Nature Computational Science,10.1038/s43588-026-00956-4,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13216063/figure/Fig2/,本轮新增,分类表现、注意图和概念熵示意分层
+NCS_PMC13216063_F03,Nature Computational Science,10.1038/s43588-026-00956-4,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13216063/figure/Fig3/,本轮新增,三幅对应矩阵对照表征，下方拆分概念维度
+NCS_PMC13216063_F04,Nature Computational Science,10.1038/s43588-026-00956-4,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13216063/figure/Fig4/,本轮新增,两个语义地图并排，迁移流程和一致性矩阵下置
+NCS_PMC13216063_F05,Nature Computational Science,10.1038/s43588-026-00956-4,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13216063/figure/Fig5/,本轮新增,两阶段概念学习对应准确率分布和距离矩阵
+NCS_PMC13216063_F06,Nature Computational Science,10.1038/s43588-026-00956-4,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13216063/figure/Fig6/,本轮新增,命名实验时间线接模型与脑区相似性图
+NCS_PMC13593572_F01,Nature Computational Science,10.1038/s43588-026-01030-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13593572/figure/Fig1/,本轮新增,持续学习按批次递进，各阶段保留模型状态
+NCS_PMC13593572_F02,Nature Computational Science,10.1038/s43588-026-01030-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13593572/figure/Fig2/,本轮新增,方法按行、数据整合阶段按列，小图位置固定
+NCS_PMC13593572_F03,Nature Computational Science,10.1038/s43588-026-01030-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13593572/figure/Fig3/,本轮新增,多模态投影逐格比较，下方汇总任务指标
+NCS_PMC13593572_F04,Nature Computational Science,10.1038/s43588-026-01030-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13593572/figure/Fig4/,本轮新增,新旧组织嵌入用同一标签，再核对混淆矩阵
+NCS_PMC13593572_F05,Nature Computational Science,10.1038/s43588-026-01030-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13593572/figure/Fig5/,本轮新增,参考映射到查询，分批标签转移与准确率对应
+NCS_PMC13593572_F06,Nature Computational Science,10.1038/s43588-026-01030-9,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13593572/figure/Fig6/,本轮新增,跨数据集图谱对照类别占比、标记及注释
+NCS_PMC13787979_F01,Nature Computational Science,10.1038/s43588-026-01065-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13787979/figure/Fig1/,本轮新增,沿两种分子形变坐标比较能量曲线及态序
+NCS_PMC13787979_F02,Nature Computational Science,10.1038/s43588-026-01065-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13787979/figure/Fig2/,本轮新增,不同体系分别结合能面、切线与参照结果
+NC_PMC12627095_F01,Nature Communications,10.1038/s41467-025-65054-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12627095/figure/Fig1/,本轮新增,扫描装置切面、实测容积和采集时序相邻
+NC_PMC12627095_F02,Nature Communications,10.1038/s41467-025-65054-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12627095/figure/Fig2/,本轮新增,连续三维帧对应移动曲线、频谱和相位
+NC_PMC12627095_F03,Nature Communications,10.1038/s41467-025-65054-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12627095/figure/Fig3/,本轮新增,全脑分区图引出各深度血管图与断层
+NC_PMC12627095_F04,Nature Communications,10.1038/s41467-025-65054-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12627095/figure/Fig4/,本轮新增,按时刻排脑区图，右列给对应局部时序
+NC_PMC12627095_F05,Nature Communications,10.1038/s41467-025-65054-x,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12627095/figure/Fig5/,本轮新增,扫描示意接同体干的两种显影及断面
+NC_PMC12627095_F06,Nature Communications,10.1038/s41467-025-65054-x,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12627095/figure/Fig6/,本轮新增,同一时间编码串起全身分布、局部与动力学
+NC_PMC13320172_F01,Nature Communications,10.1038/s41467-026-74861-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13320172/figure/Fig1/,本轮新增,红蓝闭环表示不同延迟，探测器在环外
+NC_PMC13320172_F02,Nature Communications,10.1038/s41467-026-74861-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13320172/figure/Fig2/,本轮新增,展开原回路为时间轴，交叉弧线对应相遇时刻
+NC_PMC13320172_F03,Nature Communications,10.1038/s41467-026-74861-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13320172/figure/Fig3/,本轮新增,以立体光台标清入射、回路和出射端口
+NC_PMC13320172_F04,Nature Communications,10.1038/s41467-026-74861-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13320172/figure/Fig4/,本轮新增,沿纵向分开输入制备和逻辑门操作
+NC_PMC13320172_F05,Nature Communications,10.1038/s41467-026-74861-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13320172/figure/Fig5/,本轮新增,沿时间轴展开同一逻辑门，操作色码保留
+NC_PMC13320172_F06,Nature Communications,10.1038/s41467-026-74861-9,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13320172/figure/Fig6/,本轮新增,以线框及实柱对照理论与实测真值表
+NC_PMC13342594_F02,Nature Communications,10.1038/s41467-026-71835-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13342594/figure/Fig2/,本轮新增,同一区域在两种成像条件对应位置取剖线
+NC_PMC13342594_F03,Nature Communications,10.1038/s41467-026-71835-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13342594/figure/Fig3/,本轮新增,两次容积分割与相同位置横切面积对应
+NC_PMC13342594_F04,Nature Communications,10.1038/s41467-026-71835-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13342594/figure/Fig4/,本轮新增,标注注入位置和扫描平面，再对照动力学
+NC_PMC13342594_F05,Nature Communications,10.1038/s41467-026-71835-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13342594/figure/Fig5/,本轮新增,先定位组织，再用局部叠线和距离图显示运动
+NC_PMC13342594_F06,Nature Communications,10.1038/s41467-026-71835-9,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13342594/figure/Fig6/,本轮新增,时间差图、三维位移和距离分布对应
+NC_PMC13389240_F01,Nature Communications,10.1038/s41467-026-73390-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13389240/figure/Fig1/,本轮新增,显微实像配三种器件的端口与模式示意
+NC_PMC13389240_F02,Nature Communications,10.1038/s41467-026-73390-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13389240/figure/Fig2/,本轮新增,显微图和两频率场图对应透射谱
+NC_PMC13389240_F03,Nature Communications,10.1038/s41467-026-73390-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13389240/figure/Fig3/,本轮新增,为各模式重复场图与传输带宽读数
+NC_PMC13389240_F04,Nature Communications,10.1038/s41467-026-73390-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13389240/figure/Fig4/,本轮新增,框选反射器，接腔谱、谐振峰及间距
+NC_PMC13396208_F02,Nature Communications,10.1038/s41467-026-73934-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13396208/figure/Fig2/,本轮新增,微腔几何、带隙及透射谷相互对照
+NC_PMC13396208_F03,Nature Communications,10.1038/s41467-026-73934-z,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13396208/figure/Fig3/,本轮新增,热区颜色图定位调制，曲线说明响应
+NC_PMC13396208_F04,Nature Communications,10.1038/s41467-026-73934-z,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13396208/figure/Fig4/,本轮新增,实验系统图连到芯片实物、光谱标定矩阵
+NC_PMC13396208_F05,Nature Communications,10.1038/s41467-026-73934-z,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13396208/figure/Fig5/,本轮新增,重建与参照分上下排，尖峰位置保留
+NC_PMC13415528_F01,Nature Communications,10.1038/s41467-026-75873-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13415528/figure/Fig1/,本轮新增,用透视区分受限光模与扩散分子并嵌入实物
+NC_PMC13415528_F02,Nature Communications,10.1038/s41467-026-75873-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13415528/figure/Fig2/,本轮新增,两偏振损耗谱配不同开口率场分布
+NC_PMC13415528_F03,Nature Communications,10.1038/s41467-026-75873-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13415528/figure/Fig3/,本轮新增,显微照片标出关键结构，下方按几何条件叠谱
+NC_PMC13415528_F04,Nature Communications,10.1038/s41467-026-75873-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13415528/figure/Fig4/,本轮新增,第二结构沿用显微视角和透射谱定义
+NC_PMC13415528_F05,Nature Communications,10.1038/s41467-026-75873-1,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13415528/figure/Fig5/,本轮新增,两种开口分数分别比较不同传播长度
+NC_PMC13415528_F06,Nature Communications,10.1038/s41467-026-75873-1,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13415528/figure/Fig6/,本轮新增,浓度系列谱线汇成吸收系数并与体相比较
+NC_PMC13415826_F01,Nature Communications,10.1038/s41467-026-74328-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13415826/figure/Fig1/,本轮新增,晶体与自旋排列同磁场相区对应
+NC_PMC13415826_F02,Nature Communications,10.1038/s41467-026-74328-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13415826/figure/Fig2/,本轮新增,偏振入射几何对应温度场强两类扫描
+NC_PMC13415826_F03,Nature Communications,10.1038/s41467-026-74328-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13415826/figure/Fig3/,本轮新增,场强温度热图配指定截面和对照样品
+NC_PMC13415826_F04,Nature Communications,10.1038/s41467-026-74328-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13415826/figure/Fig4/,本轮新增,总响应与对称分量连续过渡到相区解释
+NC_PMC13463075_F01,Nature Communications,10.1038/s41467-026-74804-4,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13463075/figure/Fig1/,本轮新增,能级与态密度关联到可测角分辨响应
+NC_PMC13463075_F02,Nature Communications,10.1038/s41467-026-74804-4,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13463075/figure/Fig2/,本轮新增,两厚度的能谱图并列，并给表面形貌
+NC_PMC13463075_F03,Nature Communications,10.1038/s41467-026-74804-4,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13463075/figure/Fig3/,本轮新增,光路、焦移曲线、倍频谱和偏振图分工
+NC_PMC13463075_F04,Nature Communications,10.1038/s41467-026-74804-4,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13463075/figure/Fig4/,本轮新增,按厚度比较功率律、强度与效率
+NC_PMC13483437_F01,Nature Communications,10.1038/s41467-026-75505-8,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13483437/figure/Fig1/,本轮新增,从表型定义走到按类别展开的测量表
+NC_PMC13483437_F02,Nature Communications,10.1038/s41467-026-75505-8,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13483437/figure/Fig2/,本轮新增,左侧逐步提问，右侧按颜色匹配分析阶段
+NC_PMC13483437_F03,Nature Communications,10.1038/s41467-026-75505-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13483437/figure/Fig3/,本轮新增,不同图像语料分别用嵌入与实例检验表征
+NC_PMC13483437_F04,Nature Communications,10.1038/s41467-026-75505-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13483437/figure/Fig4/,本轮新增,视频对象和运动标签各着色以解释聚类
+NC_PMC13483437_F05,Nature Communications,10.1038/s41467-026-75505-8,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13483437/figure/Fig5/,本轮新增,迁移序列和聚类嵌入对应形状实例
+NC_PMC13483437_F06,Nature Communications,10.1038/s41467-026-75505-8,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13483437/figure/Fig6/,本轮新增,按簇给代表细胞而后解释差异特征
+NC_PMC13494030_F01,Nature Communications,10.1038/s41467-026-75750-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13494030/figure/Fig1/,本轮新增,抽象逻辑阵列逐层映射到光子单元
+NC_PMC13494030_F02,Nature Communications,10.1038/s41467-026-75750-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13494030/figure/Fig2/,本轮新增,芯片照片上的分区与各端口光谱对应
+NC_PMC13494030_F03,Nature Communications,10.1038/s41467-026-75750-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13494030/figure/Fig3/,本轮新增,实验连线图下面逐输入模式排波形
+NC_PMC13494030_F04,Nature Communications,10.1038/s41467-026-75750-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13494030/figure/Fig4/,本轮新增,加减运算用不同分支，对应逐行逻辑波形
+NC_PMC13494030_F05,Nature Communications,10.1038/s41467-026-75750-x,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13494030/figure/Fig5/,本轮新增,按发送、接收分排波形，另以图像演示运算
+NC_PMC13522528_F01,Nature Communications,10.1038/s41467-026-75967-w,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13522528/figure/Fig1/,本轮新增,品质因子尺度关系下接对称性与模式结构
+NC_PMC13522528_F02,Nature Communications,10.1038/s41467-026-75967-w,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13522528/figure/Fig2/,本轮新增,按结构扰动顺序对齐偏振纹理和品质图
+NC_PMC13522528_F03,Nature Communications,10.1038/s41467-026-75967-w,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13522528/figure/Fig3/,本轮新增,扫描光路接模拟切面与对应实测轮廓
+NC_PMC13522528_F04,Nature Communications,10.1038/s41467-026-75967-w,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13522528/figure/Fig4/,本轮新增,重建能带和峰宽测量接鲁棒性比较
+NC_PMC13522528_F05,Nature Communications,10.1038/s41467-026-75967-w,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13522528/figure/Fig5/,本轮新增,传感阵列读出形成重建谱，与参照叠合
+NC_PMC13522590_F01,Nature Communications,10.1038/s41467-026-76042-0,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13522590/figure/Fig1/,本轮新增,环形示意解释磁通，谱线随反射相位连续展开
+NC_PMC13522590_F02,Nature Communications,10.1038/s41467-026-76042-0,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13522590/figure/Fig2/,本轮新增,晶格边界与单元放大接形态演变曲线
+NC_PMC13522590_F03,Nature Communications,10.1038/s41467-026-76042-0,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13522590/figure/Fig3/,本轮新增,层状结构、显微局部与实验光路分区
+NC_PMC13522590_F04,Nature Communications,10.1038/s41467-026-76042-0,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13522590/figure/Fig4/,本轮新增,用指定取样点将发光谱、近场和远场对应
+NC_PMC13522590_F05,Nature Communications,10.1038/s41467-026-76042-0,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13522590/figure/Fig5/,本轮新增,非规则孔结构配不同间距的场图和剖线
+NC_PMC13623952_F01,Nature Communications,10.1038/s41467-026-76041-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13623952/figure/Fig1/,本轮新增,沿光纤的位点编号贯穿制作和实测谱图
+NC_PMC13623952_F02,Nature Communications,10.1038/s41467-026-76041-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13623952/figure/Fig2/,本轮新增,实测及模型左右对应，框区在下方放大
+NC_PMC13623952_F03,Nature Communications,10.1038/s41467-026-76041-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13623952/figure/Fig3/,本轮新增,带图与界面谱用竖虚线定位过渡
+NC_PMC13623952_F04,Nature Communications,10.1038/s41467-026-76041-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13623952/figure/Fig4/,本轮新增,模态阶数标在线上并对应耦合距离曲线
+NC_PMC13680363_F01,Nature Communications,10.1038/s41467-026-77580-3,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13680363/figure/Fig1/,本轮新增,手腕位置和传感器剖面衔接读出信号
+NC_PMC13680363_F02,Nature Communications,10.1038/s41467-026-77580-3,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13680363/figure/Fig2/,本轮新增,上下两种偏移位置分别对应声场和时间信号
+NC_PMC13680363_F03,Nature Communications,10.1038/s41467-026-77580-3,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13680363/figure/Fig3/,本轮新增,光斑尺寸实测配频率、时间和空间响应
+NC_PMC13680363_F04,Nature Communications,10.1038/s41467-026-77580-3,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13680363/figure/Fig4/,本轮新增,在时间图上描出血管两壁，下方换算直径
+NC_PMC13680363_F05,Nature Communications,10.1038/s41467-026-77580-3,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13680363/figure/Fig5/,本轮新增,转角为行，三种成像方式为列，同窗对照
+NC_PMC13680363_F06,Nature Communications,10.1038/s41467-026-77580-3,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13680363/figure/Fig6/,本轮新增,手臂位置对照连续血压曲线与一致性图
+NC_PMC13722699_F01,Nature Communications,10.1038/s41467-026-78699-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13722699/figure/Fig1/,本轮新增,多角度采集、时序门控、波谱重建和光路分区
+NC_PMC13722699_F02,Nature Communications,10.1038/s41467-026-78699-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13722699/figure/Fig2/,本轮新增,深度切片逐列对应两模态及其截线宽度
+NC_PMC13722699_F03,Nature Communications,10.1038/s41467-026-78699-z,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13722699/figure/Fig3/,本轮新增,指定波数图与区域谱线及成分相关对应
+NC_PMC13722699_F04,Nature Communications,10.1038/s41467-026-78699-z,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13722699/figure/Fig4/,本轮新增,追踪点着时间色，另画位移与扩散分布
+NC_PMC13782578_F01,Nature Communications,10.1038/s41467-026-78668-6,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13782578/figure/Fig1/,本轮新增,用不同色光路分开激发和采集，下接扫面几何
+NC_PMC13782578_F02,Nature Communications,10.1038/s41467-026-78668-6,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13782578/figure/Fig2/,本轮新增,全景中编号微珠回指三轴切面与剖线
+NC_PMC13782578_F03,Nature Communications,10.1038/s41467-026-78668-6,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13782578/figure/Fig3/,本轮新增,单光子双光子同视野，框出位置量化对比
+NC_PMC13782578_F04,Nature Communications,10.1038/s41467-026-78668-6,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13782578/figure/Fig4/,本轮新增,同处荧光点并列成像，逐方向给宽度
+NC_PMC13782578_F05,Nature Communications,10.1038/s41467-026-78668-6,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13782578/figure/Fig5/,本轮新增,全景局部、时间截图和强度轨迹相联系
+NC_PMC13782578_F06,Nature Communications,10.1038/s41467-026-78668-6,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13782578/figure/Fig6/,本轮新增,未刺激与刺激条件同区域放大并定量
+NC_PMC13809174_F01,Nature Communications,10.1038/s41467-026-78862-6,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809174/figure/Fig1/,本轮新增,中央硬件周围分扇区概括各类用途
+NC_PMC13809174_F02,Nature Communications,10.1038/s41467-026-78862-6,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809174/figure/Fig2/,本轮新增,器件示意接实物不同部位及截面放大
+NC_PMC13809174_F03,Nature Communications,10.1038/s41467-026-78862-6,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809174/figure/Fig3/,本轮新增,芯片全景定位结构，拟合结果接传播距离
+NC_PMC13809174_F04,Nature Communications,10.1038/s41467-026-78862-6,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809174/figure/Fig4/,本轮新增,量测配置各自对应静态与频域响应
+NC_PMC13809174_F05,Nature Communications,10.1038/s41467-026-78862-6,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809174/figure/Fig5/,本轮新增,电测布置和等效电路接阻抗与带宽
+NC_PMC13809174_F06,Nature Communications,10.1038/s41467-026-78862-6,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809174/figure/Fig6/,本轮新增,用文献点与本工作星号比较波长和带宽
+NC_PMC13809647_F01,Nature Communications,10.1038/s41467-026-78809-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809647/figure/Fig1/,本轮新增,制作截面与腔中位置对应三轴场量
+NC_PMC13809647_F02,Nature Communications,10.1038/s41467-026-78809-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809647/figure/Fig2/,本轮新增,双偏振成对排空间图，右侧给角分布
+NC_PMC13809647_F03,Nature Communications,10.1038/s41467-026-78809-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809647/figure/Fig3/,本轮新增,单发光点位置对应饱和曲线和零延迟放大
+NC_PMC13809647_F04,Nature Communications,10.1038/s41467-026-78809-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809647/figure/Fig4/,本轮新增,谱线和共振的局部峰对应寿命衰减
+NC_PMC13809647_F05,Nature Communications,10.1038/s41467-026-78809-x,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13809647/figure/Fig5/,本轮新增,三个激发功率的峰列共用时间轴，中央峰放大
+NE_PMC10449622_F01,Nature Electronics,10.1038/s41928-023-00991-3,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10449622/figure/Fig1/,本轮新增,尺寸比较散点连到接触材料和器件布局
+NE_PMC10449622_F03,Nature Electronics,10.1038/s41928-023-00991-3,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10449622/figure/Fig3/,本轮新增,输运图按偏置区域放大，配能级解释
+NE_PMC10449622_F04,Nature Electronics,10.1038/s41928-023-00991-3,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10449622/figure/Fig4/,本轮新增,能带和声子谱分别接态密度与能标分布
+NE_PMC10449622_F05,Nature Electronics,10.1038/s41928-023-00991-3,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10449622/figure/Fig5/,本轮新增,多栅极响应以平面、切片和剖线互证
+NE_PMC11045460_F01,Nature Electronics,10.1038/s41928-024-01137-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11045460/figure/Fig1/,本轮新增,工艺剖面逐层接显微实物与开关回线
+NE_PMC11045460_F02,Nature Electronics,10.1038/s41928-024-01137-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11045460/figure/Fig2/,本轮新增,滞回曲线、时间与电荷坐标分别展现阈值
+NE_PMC11045460_F03,Nature Electronics,10.1038/s41928-024-01137-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11045460/figure/Fig3/,本轮新增,电学回线上的编号对应原位显微快照
+NE_PMC11045460_F04,Nature Electronics,10.1038/s41928-024-01137-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11045460/figure/Fig4/,本轮新增,电路、真值表与读写时序同页对照
+NE_PMC11078753_F01,Nature Electronics,10.1038/s41928-024-01134-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11078753/figure/Fig1/,本轮新增,传感节点至接收器，再到异步信号的解复用
+NE_PMC11078753_F02,Nature Electronics,10.1038/s41928-024-01134-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11078753/figure/Fig2/,本轮新增,芯片框图、尺寸实照与多节点读出对应
+NE_PMC11078753_F03,Nature Electronics,10.1038/s41928-024-01134-y,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11078753/figure/Fig3/,本轮新增,分频电路连接事件率与规模、误差关系
+NE_PMC11078753_F04,Nature Electronics,10.1038/s41928-024-01134-y,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11078753/figure/Fig4/,本轮新增,从神经事件到传输再解码，用脉冲和误差验证
+NE_PMC11286532_F01,Nature Electronics,10.1038/s41928-024-01174-4,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11286532/figure/Fig1/,本轮新增,纤维密度、方向和贴附尺度分开示意
+NE_PMC11286532_F02,Nature Electronics,10.1038/s41928-024-01174-4,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11286532/figure/Fig2/,本轮新增,纤维沉积示意和真实表面贴附放大对应
+NE_PMC11286532_F04,Nature Electronics,10.1038/s41928-024-01174-4,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11286532/figure/Fig4/,本轮新增,触摸照片直接对应同步心电与双模态输出
+NE_PMC11286532_F05,Nature Electronics,10.1038/s41928-024-01174-4,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11286532/figure/Fig5/,本轮新增,取向和精度证据接可重构实例与循环记录
+NE_PMC11422161_F01,Nature Electronics,10.1038/s41928-024-01214-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422161/figure/Fig1/,本轮新增,按信号方向从量子器件到匹配、放大和解调
+NE_PMC11422161_F02,Nature Electronics,10.1038/s41928-024-01214-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422161/figure/Fig2/,本轮新增,测量与拟合热图同尺度，带偏压截线
+NE_PMC11422161_F03,Nature Electronics,10.1038/s41928-024-01214-z,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422161/figure/Fig3/,本轮新增,频率电容二维图和指定工作点剖线成对
+NE_PMC11422161_F04,Nature Electronics,10.1038/s41928-024-01214-z,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422161/figure/Fig4/,本轮新增,器件实物和等效电路接读出谱与匹配比较
+NE_PMC11422161_F05,Nature Electronics,10.1038/s41928-024-01214-z,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11422161/figure/Fig5/,本轮新增,量子点电路与有无放大条件的热图和谱对照
+NE_PMC11949831_F01,Nature Electronics,10.1038/s41928-024-01330-w,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11949831/figure/Fig1/,本轮新增,异质界面在显微截面画出边界并配拉曼
+NE_PMC11949831_F02,Nature Electronics,10.1038/s41928-024-01330-w,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11949831/figure/Fig2/,本轮新增,器件脚位实物与栅压、温度响应同页
+NE_PMC11949831_F03,Nature Electronics,10.1038/s41928-024-01330-w,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11949831/figure/Fig3/,本轮新增,宽窄电极磁滞与不同接触电阻开关对齐
+NE_PMC11949831_F04,Nature Electronics,10.1038/s41928-024-01330-w,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11949831/figure/Fig4/,本轮新增,偏置序列曲线纵向错位，下接统计分布
+NE_PMC12202481_F01,Nature Electronics,10.1038/s41928-025-01391-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12202481/figure/Fig1/,本轮新增,立体器件剖面引出转移曲线与异常区域
+NE_PMC12202481_F02,Nature Electronics,10.1038/s41928-025-01391-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12202481/figure/Fig2/,本轮新增,图上直接标鳍宽，实测与模拟分布对照
+NE_PMC12202481_F03,Nature Electronics,10.1038/s41928-025-01391-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12202481/figure/Fig3/,本轮新增,电特性拐点对应电致发光局部快照
+NE_PMC12202481_F04,Nature Electronics,10.1038/s41928-025-01391-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12202481/figure/Fig4/,本轮新增,扫向与电荷分布图对应不同导电状态
+NE_PMC12202481_F05,Nature Electronics,10.1038/s41928-025-01391-5,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12202481/figure/Fig5/,本轮新增,可靠性应力时间窗与重复测量漂移明确
+NE_PMC12202489_F02,Nature Electronics,10.1038/s41928-025-01386-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12202489/figure/Fig2/,本轮新增,受压弯曲实物对照传输衰减与灵敏度
+NE_PMC12202489_F03,Nature Electronics,10.1038/s41928-025-01386-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12202489/figure/Fig3/,本轮新增,阵列交叉点编号连接触点照片与解码表
+NE_PMC12202489_F04,Nature Electronics,10.1038/s41928-025-01386-2,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12202489/figure/Fig4/,本轮新增,手势照片逐列对应各通道时间读数
+NE_PMC12202489_F05,Nature Electronics,10.1038/s41928-025-01386-2,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12202489/figure/Fig5/,本轮新增,佩戴位置与肌肉、呼吸状态的波形相连
+NE_PMC12554778_F01,Nature Electronics,10.1038/s41928-025-01468-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12554778/figure/Fig1/,本轮新增,台阶剖线和多种基底光谱按材料同色
+NE_PMC12554778_F02,Nature Electronics,10.1038/s41928-025-01468-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12554778/figure/Fig2/,本轮新增,探测深度示意对应深度分辨能谱
+NE_PMC12554778_F03,Nature Electronics,10.1038/s41928-025-01468-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12554778/figure/Fig3/,本轮新增,转移曲线与阈值等多器件分布分开
+NE_PMC12554778_F04,Nature Electronics,10.1038/s41928-025-01468-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12554778/figure/Fig4/,本轮新增,截面界面与不同顶栅下的阈值比较
+NE_PMC13035466_F01,Nature Electronics,10.1038/s41928-025-01553-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13035466/figure/Fig1/,本轮新增,分子排列和能量比较接薄膜表面证据
+NE_PMC13035466_F02,Nature Electronics,10.1038/s41928-025-01553-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13035466/figure/Fig2/,本轮新增,四探针布局对应不同温度的电输运
+NE_PMC13035466_F03,Nature Electronics,10.1038/s41928-025-01553-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13035466/figure/Fig3/,本轮新增,迁移率用栅压、温度两个切面展开
+NE_PMC13035466_F04,Nature Electronics,10.1038/s41928-025-01553-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13035466/figure/Fig4/,本轮新增,原始扫描、临界点与归一化塌缩依序排列
+NE_PMC13035474_F01,Nature Electronics,10.1038/s41928-026-01582-8,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13035474/figure/Fig1/,本轮新增,器件层、等效电路、稳定图与能级对应
+NE_PMC13035474_F02,Nature Electronics,10.1038/s41928-026-01582-8,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13035474/figure/Fig2/,本轮新增,稳定图截线配拟合，旁列失谐与能级
+NE_PMC13035474_F03,Nature Electronics,10.1038/s41928-026-01582-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13035474/figure/Fig3/,本轮新增,脉冲路径与分角度的自旋响应图相连
+NE_PMC13035474_F04,Nature Electronics,10.1038/s41928-026-01582-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13035474/figure/Fig4/,本轮新增,脉冲序列接时间干涉纹和频域变化
+NE_PMC13035474_F05,Nature Electronics,10.1038/s41928-026-01582-8,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13035474/figure/Fig5/,本轮新增,球面旋转轴与回波脉冲、衰减包络对应
+NE_PMC13035474_F06,Nature Electronics,10.1038/s41928-026-01582-8,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13035474/figure/Fig6/,本轮新增,一维级联过渡到二维布置并标冗余路径
+NE_PMC13314535_F01,Nature Electronics,10.1038/s41928-026-01615-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13314535/figure/Fig1/,本轮新增,芯片局部逐级放大到等效电路和读出
+NE_PMC13314535_F02,Nature Electronics,10.1038/s41928-026-01615-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13314535/figure/Fig2/,本轮新增,共同功率频率轴画四种表征量工作图
+NE_PMC13314535_F03,Nature Electronics,10.1038/s41928-026-01615-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13314535/figure/Fig3/,本轮新增,原始波形、模板和滤波输出三段串联
+NE_PMC13314535_F04,Nature Electronics,10.1038/s41928-026-01615-2,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13314535/figure/Fig4/,本轮新增,累积分布逐能量对照，下面提取分辨率
+NE_PMC13493317_F01,Nature Electronics,10.1038/s41928-026-01654-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13493317/figure/Fig1/,本轮新增,栅极实物、势阱和稳定图对应工作点
+NE_PMC13493317_F02,Nature Electronics,10.1038/s41928-026-01654-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13493317/figure/Fig2/,本轮新增,读出分布和能级分支用于解释双峰
+NE_PMC13493317_F03,Nature Electronics,10.1038/s41928-026-01654-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13493317/figure/Fig3/,本轮新增,脉冲与旋转球、时域振荡和条纹对应
+NE_PMC13493317_F04,Nature Electronics,10.1038/s41928-026-01654-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13493317/figure/Fig4/,本轮新增,高温条纹与态分布、低温噪声比较
+NE_PMC13597301_F01,Nature Electronics,10.1038/s41928-026-01670-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13597301/figure/Fig1/,本轮新增,流程剖面、三原色图案与显微像逐级验证
+NE_PMC13597301_F02,Nature Electronics,10.1038/s41928-026-01670-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13597301/figure/Fig2/,本轮新增,整片基板、局部结构及微像素逐次放大
+NE_PMC13597301_F03,Nature Electronics,10.1038/s41928-026-01670-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13597301/figure/Fig3/,本轮新增,按RGB通道对比电流亮度与器件寿命
+NE_PMC13597301_F04,Nature Electronics,10.1038/s41928-026-01670-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13597301/figure/Fig4/,本轮新增,实屏图像对应光谱、色域与面板均匀性
+NE_PMC13690583_F01,Nature Electronics,10.1038/s41928-026-01705-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690583/figure/Fig1/,本轮新增,稳定图、能级及锁存态读出并列
+NE_PMC13690583_F02,Nature Electronics,10.1038/s41928-026-01705-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690583/figure/Fig2/,本轮新增,读出脉冲与参数扫描、线切和拟合对应
+NE_PMC13690583_F03,Nature Electronics,10.1038/s41928-026-01705-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690583/figure/Fig3/,本轮新增,不同自旋状态在相同外参下比较衰减
+NE_PMC13690583_F04,Nature Electronics,10.1038/s41928-026-01705-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13690583/figure/Fig4/,本轮新增,初始化操控读出分时序，对应混淆概率与振荡
+NMI_PMC10442224_F01,Nature Machine Intelligence,10.1038/s42256-023-00697-3,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442224/figure/Fig1/,本轮新增,动作和奖励回路独立于缓存和参数更新路径
+NMI_PMC10442224_F02,Nature Machine Intelligence,10.1038/s42256-023-00697-3,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442224/figure/Fig2/,本轮新增,相同输入下并排显示单流和双流汇合
+NMI_PMC10442224_F03,Nature Machine Intelligence,10.1038/s42256-023-00697-3,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442224/figure/Fig3/,本轮新增,用站点色标显示二维投影群组偏移
+NMI_PMC10442226_F01,Nature Machine Intelligence,10.1038/s42256-023-00689-3,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442226/figure/Fig1/,本轮新增,任务分支与损失同色，下面配相同局部图
+NMI_PMC10442226_F02,Nature Machine Intelligence,10.1038/s42256-023-00689-3,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442226/figure/Fig2/,本轮新增,不同任务各保留网络示意与原始、增强图组
+NMI_PMC10442226_F03,Nature Machine Intelligence,10.1038/s42256-023-00689-3,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442226/figure/Fig3/,本轮新增,双域路径和分割目标连接实际适配结果
+NMI_PMC10442226_F04,Nature Machine Intelligence,10.1038/s42256-023-00689-3,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442226/figure/Fig4/,本轮新增,触发采集步骤连到时间阵列与阈值事件
+NMI_PMC10442226_F05,Nature Machine Intelligence,10.1038/s42256-023-00689-3,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442226/figure/Fig5/,本轮新增,同场景多预测呈阵列，再分析变化分数
+NMI_PMC10442231_F02,Nature Machine Intelligence,10.1038/s42256-023-00702-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442231/figure/Fig2/,本轮新增,样本和成像流程贯穿特征、分类与验证
+NMI_PMC10442231_F03,Nature Machine Intelligence,10.1038/s42256-023-00702-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442231/figure/Fig3/,本轮新增,分类矩阵接特征排序和局部贡献分布
+NMI_PMC10442231_F04,Nature Machine Intelligence,10.1038/s42256-023-00702-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442231/figure/Fig4/,本轮新增,接触区域放大，配判别与特征归因
+NMI_PMC10442231_F05,Nature Machine Intelligence,10.1038/s42256-023-00702-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442231/figure/Fig5/,本轮新增,图像模型流程接类别混淆及热度叠图
+NMI_PMC10442231_F06,Nature Machine Intelligence,10.1038/s42256-023-00702-9,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10442231/figure/Fig6/,本轮新增,按输入通道区分预测矩阵和定位结果
+NMI_PMC10543073_F01,Nature Machine Intelligence,10.1038/s42256-022-00520-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10543073/figure/Fig1/,本轮新增,同一场景的不同传感输入分行，右侧分支汇合
+NMI_PMC10543073_F03,Nature Machine Intelligence,10.1038/s42256-022-00520-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10543073/figure/Fig3/,本轮新增,天气为列、模态为行，另给分条件量化
+NMI_PMC10543073_F04,Nature Machine Intelligence,10.1038/s42256-022-00520-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10543073/figure/Fig4/,本轮新增,在原场景叠加归因并比较各模态贡献
+NMI_PMC10543203_F01,Nature Machine Intelligence,10.1038/s42256-022-00519-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10543203/figure/Fig1/,本轮新增,数据制备、生成、验证和迁移按纵向展开
+NMI_PMC10543203_F02,Nature Machine Intelligence,10.1038/s42256-022-00519-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10543203/figure/Fig2/,本轮新增,训练进度分布与生成模型性能分开
+NMI_PMC10543203_F03,Nature Machine Intelligence,10.1038/s42256-022-00519-y,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10543203/figure/Fig3/,本轮新增,相关和无关参数的密度对齐，旁给差异大小
+NMI_PMC10543203_F04,Nature Machine Intelligence,10.1038/s42256-022-00519-y,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10543203/figure/Fig4/,本轮新增,源域迁移到多个目标，分别给收益与分布
+NMI_PMC10805654_F01,Nature Machine Intelligence,10.1038/s42256-023-00763-w,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10805654/figure/Fig1/,本轮新增,谱系树、连续密度、模型方程与调控图相连
+NMI_PMC10805654_F02,Nature Machine Intelligence,10.1038/s42256-023-00763-w,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10805654/figure/Fig2/,本轮新增,小型网络示意接速度方向及真值比较
+NMI_PMC10805654_F03,Nature Machine Intelligence,10.1038/s42256-023-00763-w,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10805654/figure/Fig3/,本轮新增,谱系投影用箭头表示流向，另标命运概率
+NMI_PMC10805654_F04,Nature Machine Intelligence,10.1038/s42256-023-00763-w,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10805654/figure/Fig4/,本轮新增,连续状态的轨迹和标记结合分群解释
+NMI_PMC10805654_F05,Nature Machine Intelligence,10.1038/s42256-023-00763-w,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10805654/figure/Fig5/,本轮新增,同一嵌入逐方法显示箭头，末端给分组统计
+NMI_PMC10805654_F06,Nature Machine Intelligence,10.1038/s42256-023-00763-w,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10805654/figure/Fig6/,本轮新增,分叉轨迹与各阶段的调控矩阵上下对应
+NMI_PMC10883886_F01,Nature Machine Intelligence,10.1038/s42256-024-00790-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10883886/figure/Fig1/,本轮新增,低计数输入经CNN到输出并列高计数参考
+NMI_PMC10883886_F02,Nature Machine Intelligence,10.1038/s42256-024-00790-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10883886/figure/Fig2/,本轮新增,在相同视野和分布上比较实测及模拟噪声
+NMI_PMC10883886_F03,Nature Machine Intelligence,10.1038/s42256-024-00790-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10883886/figure/Fig3/,本轮新增,三个检测条件各画配对散点与一致线
+NMI_PMC10883886_F04,Nature Machine Intelligence,10.1038/s42256-024-00790-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10883886/figure/Fig4/,本轮新增,每个计数条件都给原始与处理谱及截线
+NMI_PMC10957472_F01,Nature Machine Intelligence,10.1038/s42256-024-00801-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10957472/figure/Fig1/,本轮新增,网格自编码器由重建过渡到遗传表型关联
+NMI_PMC10957472_F02,Nature Machine Intelligence,10.1038/s42256-024-00801-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10957472/figure/Fig2/,本轮新增,每组心室形变图贴近对应关联峰
+NMI_PMC10957472_F03,Nature Machine Intelligence,10.1038/s42256-024-00801-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10957472/figure/Fig3/,本轮新增,分组热图比较潜变量和手工表型的关联
+NMI_PMC10957482_F01,Nature Machine Intelligence,10.1038/s42256-024-00807-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10957482/figure/Fig1/,本轮新增,预训练、下游任务和比较策略分层
+NMI_PMC10957482_F02,Nature Machine Intelligence,10.1038/s42256-024-00807-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10957482/figure/Fig2/,本轮新增,样本比例和预训练方案在并列面板检验
+NMI_PMC10957482_F03,Nature Machine Intelligence,10.1038/s42256-024-00807-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10957482/figure/Fig3/,本轮新增,跨队列预测给总体指标和分层生存曲线
+NMI_PMC10957482_F04,Nature Machine Intelligence,10.1038/s42256-024-00807-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10957482/figure/Fig4/,本轮新增,重测配对图、变化分布与扰动量化分开
+NMI_PMC10957482_F05,Nature Machine Intelligence,10.1038/s42256-024-00807-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10957482/figure/Fig5/,本轮新增,原始、等值线与热图锁定同一病灶
+NMI_PMC10957482_F06,Nature Machine Intelligence,10.1038/s42256-024-00807-9,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10957482/figure/Fig6/,本轮新增,总体生物学关联与具体功能富集分别呈现
+NMI_PMC11116106_F01,Nature Machine Intelligence,10.1038/s42256-024-00832-8,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11116106/figure/Fig1/,本轮新增,任务居中画决策循环，外圈列工具类别
+NMI_PMC11116106_F03,Nature Machine Intelligence,10.1038/s42256-024-00832-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11116106/figure/Fig3/,本轮新增,分栏记录研究者与模型交换及观察结果
+NMI_PMC11116106_F04,Nature Machine Intelligence,10.1038/s42256-024-00832-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11116106/figure/Fig4/,本轮新增,按任务显示偏好差异并区分评价维度
+NMI_PMC11266097_F01,Nature Machine Intelligence,10.1038/s42256-024-00864-0,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11266097/figure/Fig1/,本轮新增,量化码本与条件变换模型通过中间编码连接
+NMI_PMC11266097_F03,Nature Machine Intelligence,10.1038/s42256-024-00864-0,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11266097/figure/Fig3/,本轮新增,方法为列、解剖切面为行，共用统计色条
+NMI_PMC11415298_F01,Nature Machine Intelligence,10.1038/s42256-024-00883-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11415298/figure/Fig1/,本轮新增,代表性核图下配混淆和分类曲线
+NMI_PMC11415298_F02,Nature Machine Intelligence,10.1038/s42256-024-00883-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11415298/figure/Fig2/,本轮新增,各输入通道的实图、矩阵和检验曲线逐列对应
+NMI_PMC11415298_F03,Nature Machine Intelligence,10.1038/s42256-024-00883-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11415298/figure/Fig3/,本轮新增,细胞状态样图与分类混淆及ROC配对
+NMI_PMC11415298_F04,Nature Machine Intelligence,10.1038/s42256-024-00883-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11415298/figure/Fig4/,本轮新增,局部遮挡归因和性能评估分别定位到核区
+NMI_PMC11769842_F01,Nature Machine Intelligence,10.1038/s42256-024-00956-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11769842/figure/Fig1/,本轮新增,由节点状态逐级构成高阶基底
+NMI_PMC11769842_F02,Nature Machine Intelligence,10.1038/s42256-024-00956-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11769842/figure/Fig2/,本轮新增,用同色块对齐允许相乘的权重区段
+NMI_PMC11769842_F03,Nature Machine Intelligence,10.1038/s42256-024-00956-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11769842/figure/Fig3/,本轮新增,固定中心节点对照多跳与扩大截断半径
+NMI_PMC11847704_F01,Nature Machine Intelligence,10.1038/s42256-024-00978-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11847704/figure/Fig1/,本轮新增,嵌入几何变换连接对齐图与重建图
+NMI_PMC11847704_F02,Nature Machine Intelligence,10.1038/s42256-024-00978-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11847704/figure/Fig2/,本轮新增,逐行改变单一潜变量观察外观变化
+NMI_PMC11847704_F03,Nature Machine Intelligence,10.1038/s42256-024-00978-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11847704/figure/Fig3/,本轮新增,数据集和潜变量子集各自比较解耦指标
+NMI_PMC11847704_F04,Nature Machine Intelligence,10.1038/s42256-024-00978-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11847704/figure/Fig4/,本轮新增,方法行与样本列对齐，观察姿态和形状
+NMI_PMC11847705_F02,Nature Machine Intelligence,10.1038/s42256-024-00974-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11847705/figure/Fig2/,本轮新增,采样时间窗与临床终点、关联网络相接
+NMI_PMC11847705_F03,Nature Machine Intelligence,10.1038/s42256-024-00974-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11847705/figure/Fig3/,本轮新增,两模态投影用联线表示对应，再展示关联统计
+NMI_PMC11847705_F04,Nature Machine Intelligence,10.1038/s42256-024-00974-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11847705/figure/Fig4/,本轮新增,诊断时间界定输入范围，连接生存和组学结果
+NMI_PMC11847705_F05,Nature Machine Intelligence,10.1038/s42256-024-00974-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11847705/figure/Fig5/,本轮新增,沿用前一应用的投影和特征重要性参照
+NMI_PMC11847705_F06,Nature Machine Intelligence,10.1038/s42256-024-00974-9,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11847705/figure/Fig6/,本轮新增,训练规模曲线与内部节点的散点分布对应
+NMI_PMC12088599_F02,Nature Machine Intelligence,10.1038/s42256-025-01005-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12088599/figure/Fig2/,本轮新增,分动作展示实物照片，区分场景间独立任务
+NMI_PMC12088599_F03,Nature Machine Intelligence,10.1038/s42256-025-01005-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12088599/figure/Fig3/,本轮新增,实景上直接框出对象与置信度
+NMI_PMC12088599_F04,Nature Machine Intelligence,10.1038/s42256-025-01005-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12088599/figure/Fig4/,本轮新增,力、位置、速度共享时间轴和阶段背景
+NMI_PMC12088599_F05,Nature Machine Intelligence,10.1038/s42256-025-01005-x,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12088599/figure/Fig5/,本轮新增,目标轮廓、规划路径和实际绘制逐行对应
+NMI_PMC12088599_F06,Nature Machine Intelligence,10.1038/s42256-025-01005-x,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12088599/figure/Fig6/,本轮新增,单张全景交代机器人、道具与成品
+NMI_PMC12101970_F01,Nature Machine Intelligence,10.1038/s42256-025-01035-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12101970/figure/Fig1/,本轮新增,条件编码和网格序列连接训练及人群嵌入
+NMI_PMC12101970_F02,Nature Machine Intelligence,10.1038/s42256-025-01035-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12101970/figure/Fig2/,本轮新增,比较方法按行，误差映射保留相同心脏视角
+NMI_PMC12101970_F03,Nature Machine Intelligence,10.1038/s42256-025-01035-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12101970/figure/Fig3/,本轮新增,群体分布相似度与个体配准差图分区
+NMI_PMC12101970_F04,Nature Machine Intelligence,10.1038/s42256-025-01035-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12101970/figure/Fig4/,本轮新增,不同分类器并列，特征组合始终同色
+NMI_PMC12101970_F05,Nature Machine Intelligence,10.1038/s42256-025-01035-5,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12101970/figure/Fig5/,本轮新增,潜维度和表型矩阵配临床关联标记
+NMI_PMC12151855_F01,Nature Machine Intelligence,10.1038/s42256-024-00810-0,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12151855/figure/Fig1/,本轮新增,速度分量时序、分布尾部和轨迹互补
+NMI_PMC12151855_F02,Nature Machine Intelligence,10.1038/s42256-024-00810-0,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12151855/figure/Fig2/,本轮新增,用对数密度看长尾，插图补时间相关
+NMI_PMC12151855_F03,Nature Machine Intelligence,10.1038/s42256-024-00810-0,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12151855/figure/Fig3/,本轮新增,前后扩散过程与网络结构对应中间分布
+NMI_PMC12151855_F04,Nature Machine Intelligence,10.1038/s42256-024-00810-0,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12151855/figure/Fig4/,本轮新增,各阶结构函数按尺度对齐并保留统计误差
+NMI_PMC12151855_F05,Nature Machine Intelligence,10.1038/s42256-024-00810-0,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12151855/figure/Fig5/,本轮新增,相同指数分别比较模拟和实验
+NMI_PMC12151855_F06,Nature Machine Intelligence,10.1038/s42256-024-00810-0,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12151855/figure/Fig6/,本轮新增,损失曲线上标训练阶段，插图核查统计恢复
+NMI_PMC12185311_F01,Nature Machine Intelligence,10.1038/s42256-025-01040-8,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12185311/figure/Fig1/,本轮新增,三模态各自产生类别概率，末端汇总
+NMI_PMC12185311_F02,Nature Machine Intelligence,10.1038/s42256-025-01040-8,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12185311/figure/Fig2/,本轮新增,个体表型格以离散填色表达出现与否
+NMI_PMC12185311_F03,Nature Machine Intelligence,10.1038/s42256-025-01040-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12185311/figure/Fig3/,本轮新增,在统一嵌入上突出各基因并回指原图
+NMI_PMC12185311_F04,Nature Machine Intelligence,10.1038/s42256-025-01040-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12185311/figure/Fig4/,本轮新增,列明评估人群构成后再给ROC
+NMI_PMC12283351_F01,Nature Machine Intelligence,10.1038/s42256-025-01054-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283351/figure/Fig1/,本轮新增,实验装置与任务场景分开，路径在右侧示意
+NMI_PMC12283351_F02,Nature Machine Intelligence,10.1038/s42256-025-01054-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283351/figure/Fig2/,本轮新增,视觉定位处理逐级接强化学习状态和更新
+NMI_PMC12283351_F03,Nature Machine Intelligence,10.1038/s42256-025-01054-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283351/figure/Fig3/,本轮新增,场景几何与奖励轨迹逐列对齐
+NMI_PMC12283351_F04,Nature Machine Intelligence,10.1038/s42256-025-01054-2,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283351/figure/Fig4/,本轮新增,训练曲线、实物连续帧与访问位置密度互参
+NMI_PMC12283351_F05,Nature Machine Intelligence,10.1038/s42256-025-01054-2,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283351/figure/Fig5/,本轮新增,以垂直线明确训练环境切换再比较表现
+NMI_PMC12283351_F06,Nature Machine Intelligence,10.1038/s42256-025-01054-2,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283351/figure/Fig6/,本轮新增,流场图与帧位置对应，区分目标和轨迹
+NMI_PMC12283357_F01,Nature Machine Intelligence,10.1038/s42256-025-01062-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283357/figure/Fig1/,本轮新增,人体感知控制与机器人预测回路并行映射
+NMI_PMC12283357_F02,Nature Machine Intelligence,10.1038/s42256-025-01062-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283357/figure/Fig2/,本轮新增,控制架构同预测时窗展开图相连
+NMI_PMC12283357_F03,Nature Machine Intelligence,10.1038/s42256-025-01062-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283357/figure/Fig3/,本轮新增,加速度和物体旋转共时轴比较控制方式
+NMI_PMC12283373_F01,Nature Machine Intelligence,10.1038/s42256-025-01052-4,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283373/figure/Fig1/,本轮新增,路径模型示意对应矩阵，再引到双网络
+NMI_PMC12283373_F03,Nature Machine Intelligence,10.1038/s42256-025-01052-4,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283373/figure/Fig3/,本轮新增,组学相关排行接组织切片和多尺度热图
+NMI_PMC12283373_F05,Nature Machine Intelligence,10.1038/s42256-025-01052-4,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12283373/figure/Fig5/,本轮新增,相同组织位置跨模态颜色对照与空间统计
+NMI_PMC12364712_F01,Nature Machine Intelligence,10.1038/s42256-025-01074-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12364712/figure/Fig1/,本轮新增,配准切片到图块输入，再拆解翻译损失和对比学习
+NMI_PMC12364712_F02,Nature Machine Intelligence,10.1038/s42256-025-01074-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12364712/figure/Fig2/,本轮新增,以表格先概括指标，下排同一视野按标记物配对显示实测与预测
+NMI_PMC12364712_F03,Nature Machine Intelligence,10.1038/s42256-025-01074-y,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12364712/figure/Fig3/,本轮新增,肿瘤中心与边界分栏，局部细胞分类图连到整体空间分布
+NMI_PMC12364712_F04,Nature Machine Intelligence,10.1038/s42256-025-01074-y,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12364712/figure/Fig4/,本轮新增,组织切片定位全片，不同标志物各自成列并按真值与预测成行
+NMI_PMC12364712_F05,Nature Machine Intelligence,10.1038/s42256-025-01074-y,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12364712/figure/Fig5/,本轮新增,同一病例并列切片与预测叠图，病例分组的箱线分布紧随其后
+NMI_PMC12364712_F06,Nature Machine Intelligence,10.1038/s42256-025-01074-y,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12364712/figure/Fig6/,本轮新增,全片标记结果引出分组流程，再接队列统计与生存曲线
+NMI_PMC12460167_F01,Nature Machine Intelligence,10.1038/s42256-025-01104-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12460167/figure/Fig1/,本轮新增,电极位置和编码器先定义输入输出，下方并列实测与模型的统计响应
+NMI_PMC12460167_F02,Nature Machine Intelligence,10.1038/s42256-025-01104-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12460167/figure/Fig2/,本轮新增,同一声音在多次记录的热图对齐，以时间趋势呈现非平稳变化
+NMI_PMC12460167_F03,Nature Machine Intelligence,10.1038/s42256-025-01104-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12460167/figure/Fig3/,本轮新增,共享声音编码器分至各动物解码器，与每种训练设置的定量效果对照
+NMI_PMC12460167_F04,Nature Machine Intelligence,10.1038/s42256-025-01104-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12460167/figure/Fig4/,本轮新增,按声音类型排成列，各列共享波形、实测神经活动和预测活动的时间轴
+NMI_PMC12460167_F05,Nature Machine Intelligence,10.1038/s42256-025-01104-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12460167/figure/Fig5/,本轮新增,把每种神经生理现象独立成组，同组并列实测与预测响应
+NMI_PMC12552120_F01,Nature Machine Intelligence,10.1038/s42256-025-01124-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/figure/Fig1/,本轮新增,相似性来源各占一支，右侧按判据分流，颜色区分最终数据集
+NMI_PMC12552120_F02,Nature Machine Intelligence,10.1038/s42256-025-01124-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/figure/Fig2/,本轮新增,同一结合位点对齐后叠加结构，格内保留对应相似性数值
+NMI_PMC12552120_F03,Nature Machine Intelligence,10.1038/s42256-025-01124-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/figure/Fig3/,本轮新增,按过滤前后分组，性能条形汇总与单例误差箱线图上下对应
+NMI_PMC12552120_F04,Nature Machine Intelligence,10.1038/s42256-025-01124-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/figure/Fig4/,本轮新增,化合物和蛋白质两路构图后汇合，邻图展开模型内消息处理次序
+NMI_PMC12552120_F05,Nature Machine Intelligence,10.1038/s42256-025-01124-5,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552120/figure/Fig5/,本轮新增,在一致的误差指标下横向排列消融项，数据集过滤的比较独占面板
+NMI_PMC12552134_F01,Nature Machine Intelligence,10.1038/s42256-025-01127-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552134/figure/Fig1/,本轮新增,各任务给出输入随时间的定义，旁边画与该任务对应的网络输入输出
+NMI_PMC12552134_F02,Nature Machine Intelligence,10.1038/s42256-025-01127-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552134/figure/Fig2/,本轮新增,各架构的群体轨迹及单元选择性先分格展示，再以嵌入说明组间对应
+NMI_PMC12552134_F03,Nature Machine Intelligence,10.1038/s42256-025-01127-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552134/figure/Fig3/,本轮新增,固定点构型按网络激活函数排列，降维散点用颜色回指原组
+NMI_PMC12552134_F04,Nature Machine Intelligence,10.1038/s42256-025-01127-2,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552134/figure/Fig4/,本轮新增,连接矩阵、带符号连线和决策热图按同一种架构逐行对照
+NMI_PMC12552134_F05,Nature Machine Intelligence,10.1038/s42256-025-01127-2,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12552134/figure/Fig5/,本轮新增,两种任务并排，每列按轨迹、固定点及嵌入顺序解释
+NMI_PMC12629977_F01,Nature Machine Intelligence,10.1038/s42256-025-01122-7,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12629977/figure/Fig1/,本轮新增,噪声与细胞图像汇入扩散模型，计算准则置于对应分支上方
+NMI_PMC12629977_F02,Nature Machine Intelligence,10.1038/s42256-025-01122-7,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12629977/figure/Fig2/,本轮新增,模型和专家的置信度曲线同尺度比较，小面板记参数的联合分布
+NMI_PMC12629977_F03,Nature Machine Intelligence,10.1038/s42256-025-01122-7,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12629977/figure/Fig3/,本轮新增,用密度图比较正常与异常分数，再以折线观察训练数据量的影响
+NMI_PMC12629977_F04,Nature Machine Intelligence,10.1038/s42256-025-01122-7,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12629977/figure/Fig4/,本轮新增,先示范原图、热图和覆盖结果，再按原类别与拟变类别排列反事实热图
+NMI_PMC12719229_F02,Nature Machine Intelligence,10.1038/s42256-025-01149-w,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12719229/figure/Fig2/,本轮新增,结构截面、显微照片和电学曲线分层，比例尺贴在照片内部
+NMI_PMC12719229_F03,Nature Machine Intelligence,10.1038/s42256-025-01149-w,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12719229/figure/Fig3/,本轮新增,训练流程中的误差校正用反馈线返回下一轮，下面验证更新误差
+NMI_PMC12719229_F05,Nature Machine Intelligence,10.1038/s42256-025-01149-w,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12719229/figure/Fig5/,本轮新增,同一迷宫中的路线、学习曲线、方向场和价值热图分面呈现
+NMI_PMC12851923_F01,Nature Machine Intelligence,10.1038/s42256-025-01160-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12851923/figure/Fig1/,本轮新增,按数据集、方法和任务顺次组织基准，输出端各自标明成功比例
+NMI_PMC12851923_F02,Nature Machine Intelligence,10.1038/s42256-025-01160-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12851923/figure/Fig2/,本轮新增,方法分组和阈值柱形共同呈现，顶部直接标记该集合的成功率
+NMI_PMC12851923_F03,Nature Machine Intelligence,10.1038/s42256-025-01160-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12851923/figure/Fig3/,本轮新增,沿用基准图的方法顺序及阈值图例，标题与图注明确换用的测试集
+NMI_PMC12851923_F04,Nature Machine Intelligence,10.1038/s42256-025-01160-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12851923/figure/Fig4/,本轮新增,固定柱形编码，把同一基准上的多种判定条件并列
+NMI_PMC12851923_F05,Nature Machine Intelligence,10.1038/s42256-025-01160-1,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12851923/figure/Fig5/,本轮新增,在多配体测试集上保持相同百分比尺度，图注标明较小样本量
+NMI_PMC12932100_F01,Nature Machine Intelligence,10.1038/s42256-026-01190-3,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932100/figure/Fig1/,本轮新增,两条采集与标注路线并排，输出汇入模型，再用装置图交代应用场景
+NMI_PMC12932100_F02,Nature Machine Intelligence,10.1038/s42256-026-01190-3,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932100/figure/Fig2/,本轮新增,先以影像定位感知难点，各训练数据处理步骤用对应中间图像说明
+NMI_PMC12932100_F03,Nature Machine Intelligence,10.1038/s42256-026-01190-3,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932100/figure/Fig3/,本轮新增,真实与合成组织分行，掩膜和生成结果对应，配以数据集分布摘要
+NMI_PMC12932100_F04,Nature Machine Intelligence,10.1038/s42256-026-01190-3,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932100/figure/Fig4/,本轮新增,上部给实物与控制框图，下部按场景排列定位影像与标注
+NMI_PMC12932100_F05,Nature Machine Intelligence,10.1038/s42256-026-01190-3,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932100/figure/Fig5/,本轮新增,重建轨迹与几何坐标配对，各组操作照片按时刻标出位置
+NMI_PMC12932100_F06,Nature Machine Intelligence,10.1038/s42256-026-01190-3,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932100/figure/Fig6/,本轮新增,血管结构上的编号定位各阶段，邻近帧沿用编号和目标标志
+NMI_PMC12932102_F01,Nature Machine Intelligence,10.1038/s42256-026-01180-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932102/figure/Fig1/,本轮新增,场景、设备、模态、应用逐层排列，统计环图与清单交代数据组成
+NMI_PMC12932102_F02,Nature Machine Intelligence,10.1038/s42256-026-01180-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932102/figure/Fig2/,本轮新增,同一类任务的多指标分组柱并排，专门面板给出信号与一致性比较
+NMI_PMC12932102_F03,Nature Machine Intelligence,10.1038/s42256-026-01180-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932102/figure/Fig3/,本轮新增,改变导联和模态时用有序折线呈现梯度，位置组合与汇总另用热图
+NMI_PMC12932102_F04,Nature Machine Intelligence,10.1038/s42256-026-01180-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932102/figure/Fig4/,本轮新增,热图压缩多个特征组合的比较，指定任务另配柱形与区间
+NMI_PMC12932102_F05,Nature Machine Intelligence,10.1038/s42256-026-01180-5,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932102/figure/Fig5/,本轮新增,左侧保留代表心律的同时间波形，右侧画重建质量与迁移任务统计
+NMI_PMC12932102_F06,Nature Machine Intelligence,10.1038/s42256-026-01180-5,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12932102/figure/Fig6/,本轮新增,主预训练路径标出各模态，缺失模态、分类和回归各自画对应分支
+NMI_PMC12965882_F03,Nature Machine Intelligence,10.1038/s42256-024-00824-8,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12965882/figure/Fig3/,本轮新增,设置比较用散点及配对相关图，受试者编码在分组比较中保留
+NMI_PMC12965882_F04,Nature Machine Intelligence,10.1038/s42256-024-00824-8,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12965882/figure/Fig4/,本轮新增,相同皮层视角分行比较模型，列区分因果设置并共用贡献色标
+NMI_PMC12965882_F05,Nature Machine Intelligence,10.1038/s42256-024-00824-8,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12965882/figure/Fig5/,本轮新增,合成器以不同颜色标识有声和无声支路，汇合后展示输出声谱
+NMI_PMC12965882_F06,Nature Machine Intelligence,10.1038/s42256-024-00824-8,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12965882/figure/Fig6/,本轮新增,编码与解码分别给出卷积或图计算结构，重复模块用一致图例表示
+NMI_PMC13201161_F01,Nature Machine Intelligence,10.1038/s42256-026-01235-7,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13201161/figure/Fig1/,本轮新增,相同元素配色投到七个模型各自的坐标系，先展示未对齐时的差异
+NMI_PMC13201161_F02,Nature Machine Intelligence,10.1038/s42256-026-01235-7,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13201161/figure/Fig2/,本轮新增,曲面示意讲清锚点变换，再在各模型投影中用相同符号指出锚点
+NMI_PMC13201161_F03,Nature Machine Intelligence,10.1038/s42256-026-01235-7,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13201161/figure/Fig3/,本轮新增,列表示锚点数量，行表示模型或采样策略，保留相同类别颜色
+NMI_PMC13201161_F04,Nature Machine Intelligence,10.1038/s42256-026-01235-7,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13201161/figure/Fig4/,本轮新增,局部与全局相似性各用独立矩阵，再用投影和参数曲线解释指标
+NMI_PMC13201161_F05,Nature Machine Intelligence,10.1038/s42256-026-01235-7,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13201161/figure/Fig5/,本轮新增,用轨迹展示微调前后的变化，参照结构和性能统计补充点云所见
+NMI_PMC13286998_F01,Nature Machine Intelligence,10.1038/s42256-026-01255-3,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13286998/figure/Fig1/,本轮新增,先把各架构的单元图、方程、参数并列，下方展开快慢状态反馈
+NMI_PMC13286998_F02,Nature Machine Intelligence,10.1038/s42256-026-01255-3,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13286998/figure/Fig2/,本轮新增,同一任务列配套参数热图、学习曲线和准确率效率散点
+NMI_PMC13286998_F03,Nature Machine Intelligence,10.1038/s42256-026-01255-3,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13286998/figure/Fig3/,本轮新增,按跳步距离和存储配置绘制精度变化，再按任务检视保持时间
+NMI_PMC13286998_F04,Nature Machine Intelligence,10.1038/s42256-026-01255-3,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13286998/figure/Fig4/,本轮新增,硬件数据通路在上，面积、开销和时序依赖分别落实到下方面板
+NMI_PMC13585549_F01,Nature Machine Intelligence,10.1038/s42256-026-01283-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13585549/figure/Fig1/,本轮新增,从实验选择难点与两类现有方法入手，再画模型更新和选点闭环
+NMI_PMC13585549_F02,Nature Machine Intelligence,10.1038/s42256-026-01283-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13585549/figure/Fig2/,本轮新增,每个应用独占一行，同一列依次呈现设定、绩效、迭代曲线与嵌入
+NMI_PMC13585549_F03,Nature Machine Intelligence,10.1038/s42256-026-01283-z,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13585549/figure/Fig3/,本轮新增,先用目标函数曲面解释特征几何，再按表示模型比较优化效果
+NMI_PMC13585549_F04,Nature Machine Intelligence,10.1038/s42256-026-01283-z,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13585549/figure/Fig4/,本轮新增,按迭代顺序重画同色嵌入点云，底部将优化轨迹与预测分布相连
+NMI_PMC13585549_F05,Nature Machine Intelligence,10.1038/s42256-026-01283-z,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13585549/figure/Fig5/,本轮新增,两条优化路线分别给工作流程，末端并排报告返回类型和实际得分
+NP_PMC10162938_F01,Nature Photonics,10.1038/s41566-023-01168-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10162938/figure/Fig1/,本轮新增,电镜图上逐一编号交错像元，尺寸及比例尺均直接贴图
+NP_PMC10162938_F02,Nature Photonics,10.1038/s41566-023-01168-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10162938/figure/Fig2/,本轮新增,用连续时间横轴画到达分布，背景色与顶部符号共同界定时间窗
+NP_PMC10162938_F03,Nature Photonics,10.1038/s41566-023-01168-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10162938/figure/Fig3/,本轮新增,探测效率对数横轴涵盖宽计数范围，两处代表工作点贴注抖动量
+NP_PMC10162938_F04,Nature Photonics,10.1038/s41566-023-01168-2,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10162938/figure/Fig4/,本轮新增,发送与接收模块分区，连线颜色和图例区分光纤与电连接
+NP_PMC10162938_F05,Nature Photonics,10.1038/s41566-023-01168-2,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10162938/figure/Fig5/,本轮新增,按基与比特排成表格，波形位置与时间箭头界定状态
+NP_PMC10162938_F06,Nature Photonics,10.1038/s41566-023-01168-2,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10162938/figure/Fig6/,本轮新增,共享连续区块横轴，上排画传输速率、下排画误码水平
+NP_PMC11449797_F01,Nature Photonics,10.1038/s41566-024-01494-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11449797/figure/Fig1/,本轮新增,先画展开的传播计算，再用反射装置将图中的层对应到实物光路
+NP_PMC11449797_F02,Nature Photonics,10.1038/s41566-024-01494-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11449797/figure/Fig2/,本轮新增,数据集按列，准确率及相关度量按行，两种输入方案贯穿整图
+NP_PMC11449797_F03,Nature Photonics,10.1038/s41566-024-01494-z,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11449797/figure/Fig3/,本轮新增,每个输入示例下用相同层序排列学习掩膜，行比较有无重复输入
+NP_PMC11449797_F04,Nature Photonics,10.1038/s41566-024-01494-z,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11449797/figure/Fig4/,本轮新增,边框区分光学段与数字段，反向更新箭头终止于各自可学习模块
+NP_PMC11449797_F05,Nature Photonics,10.1038/s41566-024-01494-z,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11449797/figure/Fig5/,本轮新增,按数据集分行，准确率随参数量的变化与损失拟合并列
+NP_PMC11706774_F01,Nature Photonics,10.1038/s41566-024-01546-4,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11706774/figure/Fig1/,本轮新增,脉冲制备步骤、回路传播和展开的状态格点分开，保留时刻编号
+NP_PMC11706774_F02,Nature Photonics,10.1038/s41566-024-01546-4,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11706774/figure/Fig2/,本轮新增,实验光路中用器件形状和分支交代调制、检测及读出位置
+NP_PMC11706774_F03,Nature Photonics,10.1038/s41566-024-01546-4,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11706774/figure/Fig3/,本轮新增,不同控制条件依序列出时隙示意，下方将观测点和理论拟合叠加
+NP_PMC11706774_F04,Nature Photonics,10.1038/s41566-024-01546-4,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC11706774/figure/Fig4/,本轮新增,两种控制方案的状态图并排，曲线沿用同一相位轴便于比较
+NP_PMC12058527_F02,Nature Photonics,10.1038/s41566-025-01619-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12058527/figure/Fig2/,本轮新增,同一仿体的空间切面、光谱截线和代表峰拟合逐层展开
+NP_PMC12058527_F03,Nature Photonics,10.1038/s41566-025-01619-y,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12058527/figure/Fig3/,本轮新增,将精度随光电子数或采样条件的变化按行列组织，明确对数尺度
+NP_PMC12058527_F04,Nature Photonics,10.1038/s41566-025-01619-y,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12058527/figure/Fig4/,本轮新增,纵向成像用虚线标出侧剖面位置，邻图与主图共用频移色条
+NP_PMC12141041_F01,Nature Photonics,10.1038/s41566-025-01640-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141041/figure/Fig1/,本轮新增,以界面为零点画入射与出射矢量，角度相对同一法向标注
+NP_PMC12141041_F02,Nature Photonics,10.1038/s41566-025-01640-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141041/figure/Fig2/,本轮新增,两束光由分光与延迟路径汇合，末端标明空间与光谱读出设备
+NP_PMC12141041_F03,Nature Photonics,10.1038/s41566-025-01640-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141041/figure/Fig3/,本轮新增,不同延迟按列，空间图、光谱和传播示意沿同一列对照
+NP_PMC12141041_F04,Nature Photonics,10.1038/s41566-025-01640-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141041/figure/Fig4/,本轮新增,三个空间区域用不同点形区分，另配总强度拟合和材料响应
+NP_PMC12141041_F05,Nature Photonics,10.1038/s41566-025-01640-1,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141041/figure/Fig5/,本轮新增,同一角度延迟热图并列原图和带局部标记图，顶部共用强度图例
+NP_PMC12141041_F06,Nature Photonics,10.1038/s41566-025-01640-1,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12141041/figure/Fig6/,本轮新增,光谱与相机图分别作为输入，箭头汇合为带波长色条的空间图
+NP_PMC12226343_F01,Nature Photonics,10.1038/s41566-025-01672-7,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12226343/figure/Fig1/,本轮新增,示意图定义调制和测量，再用方向正交的模拟纹理演示通道解混
+NP_PMC12226343_F02,Nature Photonics,10.1038/s41566-025-01672-7,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12226343/figure/Fig2/,本轮新增,三个原始通道对照调制曲线与解混分量，彩色合图保留对象图例
+NP_PMC12226343_F03,Nature Photonics,10.1038/s41566-025-01672-7,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12226343/figure/Fig3/,本轮新增,原始叠加信号与各标签分量并列，用合图及串扰统计检查分离
+NP_PMC12226343_F04,Nature Photonics,10.1038/s41566-025-01672-7,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12226343/figure/Fig4/,本轮新增,框选区域连到细丝结构放大图，配独立通道与串扰箱线图
+NP_PMC12411226_F01,Nature Photonics,10.1038/s41566-025-01708-y,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12411226/figure/Fig1/,本轮新增,器件透视、能带示意和光谱解释工作原理，下排多尺度照片定位
+NP_PMC12411226_F02,Nature Photonics,10.1038/s41566-025-01708-y,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12411226/figure/Fig2/,本轮新增,两种阵列分别以发光图、电子显微图和电流电压特性配对
+NP_PMC12411226_F03,Nature Photonics,10.1038/s41566-025-01708-y,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12411226/figure/Fig3/,本轮新增,实测与计算光谱分组并排，再以角色散图连接辐射方向和波长
+NP_PMC12411226_F04,Nature Photonics,10.1038/s41566-025-01708-y,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12411226/figure/Fig4/,本轮新增,上下对齐已框选的感测区域与代表光谱，另报质量与响应关系
+NP_PMC12411276_F01,Nature Photonics,10.1038/s41566-025-01682-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12411276/figure/Fig1/,本轮新增,原空间、映射和分类边界依序排开，下层拆解量子光路与核估计
+NP_PMC12411276_F02,Nature Photonics,10.1038/s41566-025-01682-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12411276/figure/Fig2/,本轮新增,同一带标签数据分流到两种核方法，末端用相同分类示意对照
+NP_PMC12411276_F03,Nature Photonics,10.1038/s41566-025-01682-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12411276/figure/Fig3/,本轮新增,上部光路区分片外输入与集成处理，下部按输出模式配对实验和理论概率
+NP_PMC12411276_F04,Nature Photonics,10.1038/s41566-025-01682-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12411276/figure/Fig4/,本轮新增,横轴保留真实数据集大小，线型与点形区分实验、理论及参照方法
+NP_PMC12488498_F01,Nature Photonics,10.1038/s41566-025-01745-7,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12488498/figure/Fig1/,本轮新增,模拟字母提供已知真值，同一位置的真实图像局部用箭头指出解混差异
+NP_PMC12488498_F02,Nature Photonics,10.1038/s41566-025-01745-7,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12488498/figure/Fig2/,本轮新增,光路示意与实物照片并列，通道光谱和分辨率靶逐项验证读出
+NP_PMC12488498_F06,Nature Photonics,10.1038/s41566-025-01745-7,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12488498/figure/Fig6/,本轮新增,标记物示意衔接多通道切片与合图，动态过程沿相同对象时间序列追踪
+NP_PMC12586140_F01,Nature Photonics,10.1038/s41566-025-01747-5,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140/figure/Fig1/,本轮新增,横截面电镜图旁画实测与模拟总损耗，同时给各损耗分量
+NP_PMC12586140_F02,Nature Photonics,10.1038/s41566-025-01747-5,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140/figure/Fig2/,本轮新增,用截面定位实际光纤，用长度域测量和波长域损耗及局部窗展示表征
+NP_PMC12586140_F03,Nature Photonics,10.1038/s41566-025-01747-5,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140/figure/Fig3/,本轮新增,两款纤维的损耗与色散分别成轴，并在共同波段对照
+NP_PMC12586140_F04,Nature Photonics,10.1038/s41566-025-01747-5,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12586140/figure/Fig4/,本轮新增,模拟的不同设计曲线标出最低点，旁图解释尺寸与两项指标的权衡
+NP_PMC12774855_F01,Nature Photonics,10.1038/s41566-025-01791-1,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12774855/figure/Fig1/,本轮新增,晶格与能级示意引出缺陷形成能、表面测量及对应电子结构
+NP_PMC12774855_F02,Nature Photonics,10.1038/s41566-025-01791-1,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12774855/figure/Fig2/,本轮新增,电子显微图与表面能谱分组，样品高度图保留扫描尺寸和高度色条
+NP_PMC12774855_F03,Nature Photonics,10.1038/s41566-025-01791-1,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12774855/figure/Fig3/,本轮新增,稳态与瞬态信号配电荷抽取示意，器件效率用分布和电流曲线说明
+NP_PMC12774855_F04,Nature Photonics,10.1038/s41566-025-01791-1,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12774855/figure/Fig4/,本轮新增,稳定性用实测时间曲线，深度剖析与界面示意支撑机理解释
+NP_PMC12875861_F01,Nature Photonics,10.1038/s41566-025-01806-x,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12875861/figure/Fig1/,本轮新增,局部网络和交换位置先定位，再用不同配对示意可实现的连接
+NP_PMC12875861_F02,Nature Photonics,10.1038/s41566-025-01806-x,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12875861/figure/Fig2/,本轮新增,多端口光路两端直标输入和输出模式，中间标明可编程区域
+NP_PMC12875861_F03,Nature Photonics,10.1038/s41566-025-01806-x,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12875861/figure/Fig3/,本轮新增,两种测量基作行、三种路由作列，相同矩阵顺序和公共概率色标
+NP_PMC12875861_F04,Nature Photonics,10.1038/s41566-025-01806-x,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12875861/figure/Fig4/,本轮新增,两种输出态分面呈现，柱高与同色标色相分别编码矩阵幅值与相位
+NP_PMC12965884_F01,Nature Photonics,10.1038/s41566-026-01848-9,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12965884/figure/Fig1/,本轮新增,截面图与拉丝过程对应，输入激发和输出端面以连线定位
+NP_PMC12965884_F02,Nature Photonics,10.1038/s41566-026-01848-9,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12965884/figure/Fig2/,本轮新增,同一截面坐标排实测、模拟和比较模式，色标注明强度显示差别
+NP_PMC12965884_F03,Nature Photonics,10.1038/s41566-026-01848-9,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12965884/figure/Fig3/,本轮新增,用状态密度示意解释实空间标记的计算，再用参数热图汇总
+NP_PMC12965884_F04,Nature Photonics,10.1038/s41566-026-01848-9,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12965884/figure/Fig4/,本轮新增,带结构与态密度按共同传播常数纵轴并置，颜色对应代表模式
+NP_PMC12965884_F05,Nature Photonics,10.1038/s41566-026-01848-9,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC12965884/figure/Fig5/,本轮新增,三种结构先以截面分类，再在一致扰动尺度上画稳健性
+NP_PMC13061642_F01,Nature Photonics,10.1038/s41566-025-01839-2,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13061642/figure/Fig1/,本轮新增,两种逆向光学过程并列，视场、物体和光场保持相同空间方向
+NP_PMC13061642_F02,Nature Photonics,10.1038/s41566-025-01839-2,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13061642/figure/Fig2/,本轮新增,理论极限曲线对应不同光子预算，旁边画光学设备与读出时序
+NP_PMC13061642_F03,Nature Photonics,10.1038/s41566-025-01839-2,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13061642/figure/Fig3/,本轮新增,每列对应同一纳米样品，电镜、常规图像、重建和拟合响应纵向配准
+NP_PMC13061642_F04,Nature Photonics,10.1038/s41566-025-01839-2,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13061642/figure/Fig4/,本轮新增,代表点扩散与频响为读图基准，每个物体配重建图和系数一致性散点
+NP_PMC13061644_F01,Nature Photonics,10.1038/s41566-026-01882-7,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13061644/figure/Fig1/,本轮新增,实验读出、微腔模式示意和频谱分开，连线指明探测位置
+NP_PMC13061644_F02,Nature Photonics,10.1038/s41566-026-01882-7,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13061644/figure/Fig2/,本轮新增,不同时窗与通道的频移轨迹保留各自单位，场分布另用热图
+NP_PMC13061644_F03,Nature Photonics,10.1038/s41566-026-01882-7,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13061644/figure/Fig3/,本轮新增,频率时间热图与提取的脉冲轨迹对齐，方框连到相同事件放大图
+NP_PMC13061644_F04,Nature Photonics,10.1038/s41566-026-01882-7,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13061644/figure/Fig4/,本轮新增,驻留时间、等待时间和幅值分开画分布，事件率对浓度单独给误差
+NP_PMC13061644_F05,Nature Photonics,10.1038/s41566-026-01882-7,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13061644/figure/Fig5/,本轮新增,在另一离子条件下沿用前三种分布，增加实测拍频背景的直方图
+NP_PMC13061644_F06,Nature Photonics,10.1038/s41566-026-01882-7,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13061644/figure/Fig6/,本轮新增,上排看两个通道的配对幅值，下排比较比值的分布
+NP_PMC13241314_F01,Nature Photonics,10.1038/s41566-026-01886-3,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241314/figure/Fig1/,本轮新增,结构型材料与时间调制材料分行，输入输出的偏振箭头保持同一约定
+NP_PMC13241314_F02,Nature Photonics,10.1038/s41566-026-01886-3,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241314/figure/Fig2/,本轮新增,实验全光路与薄膜作用局部放大分层，左侧列出入射偏振状态
+NP_PMC13241314_F03,Nature Photonics,10.1038/s41566-026-01886-3,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241314/figure/Fig3/,本轮新增,原始与重建热图共用坐标，旁边给相同延迟的偏振角与椭圆率
+NP_PMC13241314_F04,Nature Photonics,10.1038/s41566-026-01886-3,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241314/figure/Fig4/,本轮新增,瞬态折射率和耦合随波长的关系分开，各偏振态用固定线型
+NP_PMC13241314_F05,Nature Photonics,10.1038/s41566-026-01886-3,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241314/figure/Fig5/,本轮新增,两种圆偏振的角度观测与拟合相对照，用球面轨迹解释旋转方向
+NP_PMC13241314_F06,Nature Photonics,10.1038/s41566-026-01886-3,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241314/figure/Fig6/,本轮新增,分别绘制全波模拟的角度和椭圆率，末端用空间旋转示意解释
+NP_PMC13241319_F01,Nature Photonics,10.1038/s41566-026-01891-6,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241319/figure/Fig1/,本轮新增,先并列光谱仪原理，再画芯片、卷积与光谱恢复，应用单独分区
+NP_PMC13241319_F02,Nature Photonics,10.1038/s41566-026-01891-6,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241319/figure/Fig2/,本轮新增,芯片实物、封装和电路板提供尺寸位置，谱线与矩阵展示表征
+NP_PMC13241319_F03,Nature Photonics,10.1038/s41566-026-01891-6,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241319/figure/Fig3/,本轮新增,按单峰、多峰、不同带宽逐行排列，局部窗保留真实波数尺度
+NP_PMC13241319_F04,Nature Photonics,10.1038/s41566-026-01891-6,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241319/figure/Fig4/,本轮新增,实物样品与反射透射测量先定义场景，代表光谱、时间趋势与统计对应
+NP_PMC13241319_F05,Nature Photonics,10.1038/s41566-026-01891-6,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13241319/figure/Fig5/,本轮新增,佩戴位置和采样区域引出测量，按对象配浓度参考与随时间的曲线
+NP_PMC13427631_F01,Nature Photonics,10.1038/s41566-026-01959-3,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13427631/figure/Fig1/,本轮新增,固定与自适应采样保留同一电路画法，额外控制及输出显式标示
+NP_PMC13427631_F03,Nature Photonics,10.1038/s41566-026-01959-3,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13427631/figure/Fig3/,本轮新增,按光子数与模式数展开电路配置，再用表和小提琴图对照重复实验
+NP_PMC13427631_F04,Nature Photonics,10.1038/s41566-026-01959-3,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13427631/figure/Fig4/,本轮新增,两种电路分别配自身的核矩阵和重建指标，行间使用一致色阶
+NP_PMC13427631_F05,Nature Photonics,10.1038/s41566-026-01959-3,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13427631/figure/Fig5/,本轮新增,多种测量协议各配电路及相应不变量分布，虚线注明参照值
+NP_PMC13533830_F01,Nature Photonics,10.1038/s41566-026-01978-0,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13533830/figure/Fig1/,本轮新增,器件照片与截面先交代尺度，主示意按传播方向分出三个功能区
+NP_PMC13533830_F02,Nature Photonics,10.1038/s41566-026-01978-0,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13533830/figure/Fig2/,本轮新增,行波调制元件展开为四通道，相位关系用同一时间轴和相量图对应
+NP_PMC13533830_F03,Nature Photonics,10.1038/s41566-026-01978-0,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13533830/figure/Fig3/,本轮新增,波形优化、校准前后隔离度和选定工作点光谱依次支撑器件结果
+NP_PMC13533830_F04,Nature Photonics,10.1038/s41566-026-01978-0,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13533830/figure/Fig4/,本轮新增,双激光输入在装置示意中定义，多组功率条件的实测谱上下错开
+NP_PMC13626960_F01,Nature Photonics,10.1038/s41566-026-01974-4,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13626960/figure/Fig1/,本轮新增,物镜至传感器阵列的剖面位于上部，下方展示稀疏采样如何形成测量
+NP_PMC13626960_F02,Nature Photonics,10.1038/s41566-026-01974-4,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13626960/figure/Fig2/,本轮新增,两种显微配置按列，原始、重建与低分辨参考逐行显示同一靶
+NP_PMC13626960_F03,Nature Photonics,10.1038/s41566-026-01974-4,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13626960/figure/Fig3/,本轮新增,全视场采集、重建、时间编码轨迹和局部姿态分层排列
+NP_PMC13626960_F04,Nature Photonics,10.1038/s41566-026-01974-4,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13626960/figure/Fig4/,本轮新增,由多传感器原始帧定位个体，轨迹、时间曲线与沿体轴展开的帧互补
+NP_PMC13747816_F01,Nature Photonics,10.1038/s41566-026-01995-z,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13747816/figure/Fig1/,本轮新增,三个传播情形各配光路与波矢图，跨面板用相同颜色表示光束
+NP_PMC13747816_F02,Nature Photonics,10.1038/s41566-026-01995-z,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13747816/figure/Fig2/,本轮新增,代表性波矢配置各占一列，下面画各配置的发射分布与收集区域
+NP_PMC13747816_F03,Nature Photonics,10.1038/s41566-026-01995-z,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13747816/figure/Fig3/,本轮新增,光路和采样过程占主面板，下排用光谱、深度及横向响应验证
+NP_PMC13747816_F04,Nature Photonics,10.1038/s41566-026-01995-z,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC13747816/figure/Fig4/,本轮新增,两种背向成像方法逐列比较，同一对象行末配材料或组织示意
+SR_PMC7616312_F02,Science Robotics,10.1126/scirobotics.adk5183,Figure 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7616312/figure/F2/,本轮新增,人口学各项以图标及百分数分组，图注给抽样人群与全体访问者的关系
+SR_PMC7616312_F03,Science Robotics,10.1126/scirobotics.adk5183,Figure 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7616312/figure/F3/,本轮新增,两张照片定义操作任务，分组统计与逐人年龄散点分别阐释比较
+SR_PMC7616312_F04,Science Robotics,10.1126/scirobotics.adk5183,Figure 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7616312/figure/F4/,本轮新增,四分位年龄组和连续年龄回归分开，两种任务各自展示分布
+TPAMI_PMC10082974_F01,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2022.3153225,Fig. 1.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10082974/figure/F1/,本轮新增,两个超参数各占一面板，同一面板中误差与下界的轴分别着色
+TPAMI_PMC10082974_F02,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2022.3153225,Fig. 2.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10082974/figure/F2/,本轮新增,模拟轨道真值与推断先叠加，随后以时间序列和场图展开估计
+TPAMI_PMC10082974_F03,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2022.3153225,Fig. 3.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10082974/figure/F3/,本轮新增,脉冲栅格、潜在状态、动力场和模拟活动按观测与推断次序排开
+TPAMI_PMC10082974_F04,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2022.3153225,Fig. 4.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10082974/figure/F4/,本轮新增,两种方法共享步数轴，均值线与标准误带呈现扰动前后的瞬态
+TPAMI_PMC10082974_F05,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2022.3153225,Fig. 5.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10082974/figure/F5/,本轮新增,长序列误差曲线标出代表模型，旁边用箱线图概括分布
+TPAMI_PMC10525042_F01,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2023.3264690,Fig. 1.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10525042/figure/F1/,本轮新增,黑底数字按类别给多个手写实例，从形态理解聚类输入
+TPAMI_PMC10525042_F02,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2023.3264690,Fig. 2.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10525042/figure/F2/,本轮新增,两种真实类别数并列，横轴候选数、均值折线与标准差统一
+TPAMI_PMC10525042_F03,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2023.3264690,Fig. 3.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10525042/figure/F3/,本轮新增,全视野对照多个分割结果，局部用相同轮廓编码并标明评分
+TPAMI_PMC10525042_F04,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2023.3264690,Fig. 4.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10525042/figure/F4/,本轮新增,控制簇间距后比较估计类别数的准确率，方法颜色及区间一致
+TPAMI_PMC10644386_F01,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2023.3234291,Fig. 1.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10644386/figure/F1/,本轮新增,固定效应、随机效应和对抗分支按功能区分，用图例解释箭头
+TPAMI_PMC10644386_F02,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2023.3234291,Fig. 2.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10644386/figure/F2/,本轮新增,行固定模拟簇、列固定模型，所有面板的样本坐标及决策背景对应
+TPAMI_PMC10644386_F03,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2023.3234291,Fig. 3.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10644386/figure/F3/,本轮新增,按特征对齐两个横向分布，一边为重要性、一边为跨站点斜率变化
+TPAMI_PMC10644386_F04,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2023.3234291,Fig. 4.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10644386/figure/F4/,本轮新增,多模型的前十特征独立排序，用同一种颜色标出预设混杂特征
+TPAMI_PMC10644386_F05,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2023.3234291,Fig. 5.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10644386/figure/F5/,本轮新增,同一受试者脑切面在不同模型组复用，共用归因色标
+TPAMI_PMC10644386_F06,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2023.3234291,Fig. 6.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC10644386/figure/F6/,本轮新增,每列保持同一细胞，原图与固定效应重建下按批次排重建结果
+TPAMI_PMC7611439_F01,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2020.3008107,Fig. 1,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7611439/figure/F1/,本轮新增,按类型排列刺激实例，独立面板用搜索阵列示范实际实验输入
+TPAMI_PMC7611439_F02,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2020.3008107,Fig. 2,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7611439/figure/F2/,本轮新增,预测与感知距离的散点配代表刺激，分类误差与残差分组显示
+TPAMI_PMC7611439_F03,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2020.3008107,Fig. 3,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7611439/figure/F3/,本轮新增,各新实验的解释方差由低到高排列，柱下刺激缩略图帮助辨识任务
+TPAMI_PMC7611439_F04,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2020.3008107,Fig. 4,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7611439/figure/F4/,本轮新增,图像特征与对称特征进入两条路径，对比分类结果并用误差曲线展开
+TPAMI_PMC7611439_F05,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2020.3008107,Fig. 5,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7611439/figure/F5/,本轮新增,同一组物体在行为和模型表示空间并排，同样的轮廓作为点位标识
+TPAMI_PMC7611439_F06,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2020.3008107,Fig. 6,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC7611439/figure/F6/,本轮新增,人和两个网络设置各占一列，对称与不对称的水平垂直成对比较
+TPAMI_PMC8966209_F02,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2020.3026257,Fig. 2.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC8966209/figure/F2/,本轮新增,主干从检测到轨迹，耗时求解步骤在右侧展开为含判定与回返的子流程
+TPAMI_PMC8966209_F03,IEEE Transactions on Pattern Analysis and Machine Intelligence,10.1109/TPAMI.2020.3026257,Fig. 3.,PMC 归档全文,https://pmc.ncbi.nlm.nih.gov/articles/PMC8966209/figure/F3/,本轮新增,以同一比例展示三个时点的投影，框选细胞区域逐行连接对应放大图
