@@ -17,6 +17,14 @@ Produce publication-ready scientific figures with improved readability, visual h
 ## Evidence mapping
 Match each panel to its research question, figure legend, relevant body claims, methods and source data. Record the experimental unit, conditions, uncertainty and provenance; distinguish theory, simulation, physical measurement, representative examples and proposed mechanisms. Flag contradictions rather than silently resolving them. Consult `references/evidence-mapping.md` for domain-sensitive guidance and checked examples.
 
+## Choose the layout from the paper's argument
+Before choosing a palette or grid, write down the comparison the reader must make, what changes, and the identity that stays fixed across panels (for example, a specimen, a timestamp, a node ID or a wavelength). Consult [the field and layout guide](references/figure-library-guide.md) for worked examples. Search the [figure observation index](references/figure-observations.csv) by DOI, journal or visual term when a closer precedent would help.
+
+- For a method figure, trace one actual input to its stated output. Give each arrow a verb. Use branches for separately processed inputs, a returning edge for a documented update, a keyed inset for an expanded computation, or a timeline for ordered events. Mark where model fitting, physical acquisition and inference occur when those distinctions bear on the paper.
+- For a comparison, choose one varying factor per row or column and state what the other dimension holds fixed. Align the original, prediction, reference and error by case and coordinate. Share a quantitative scale across like quantities and identify any change of scale. Give unlike signals separate axes aligned on their common time or position.
+- For a figure combining mechanism and results, identify the link between panels: the same device location, task phase, specimen, model setting or reference measurement. Show the example closest to the relevant explanation, and place the group-level evidence next to the claim it supports. Split the figure if the panels answer independent questions.
+- Check the caption against the finished layout in reading order. Locate the sentence that refers to the figure and point to the panel that supports it. A photograph can identify a task or apparatus. A claim about reliability or performance across subjects requires the corresponding trials or subject-level data.
+
 ## Figure-type routing
 Consult `references/figure_types.md` for 14 figure types and `references/design_system.md` for style decisions.
 - **Computational methods / neural architectures:** Preserve directed edges, branch joins, operators, label-space mappings, training/inference boundaries, parameters, model freezing, weight sharing and temporal order. Keep symbols identical to the manuscript.
